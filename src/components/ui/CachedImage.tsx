@@ -1,5 +1,4 @@
 import React, { useState, useEffect, useRef } from 'react';
-import { useCachedImage } from '../../hooks/useCachedImage';
 import { optimizeCloudinaryUrl } from '../../utils/upload';
 
 interface CachedImageProps extends Omit<React.ImgHTMLAttributes<HTMLImageElement>, 'src'> {
@@ -21,7 +20,6 @@ const CachedImage: React.FC<CachedImageProps> = ({
   onError,
   ...props
 }) => {
-  const cachedSrc = useCachedImage(src);
   const [imageError, setImageError] = useState(false);
   const [isLoaded, setIsLoaded] = useState(false);
   const [fallbackIndex, setFallbackIndex] = useState(0);
@@ -29,13 +27,10 @@ const CachedImage: React.FC<CachedImageProps> = ({
 
   const fallbackCandidates = React.useMemo(() => {
     const list: string[] = [];
-    if (cachedSrc) list.push(cachedSrc);
     if (src) {
       const opt = optimizeCloudinaryUrl(src);
       if (opt && !list.includes(opt)) list.push(opt);
-      const norm = src.replace('res.cloudinary.com/dghxevycq/', 'res.cloudinary.com/h5wrfd65/').replace('res.cloudinary.com/woozq7vr/', 'res.cloudinary.com/h5wrfd65/');
-      if (!list.includes(norm)) list.push(norm);
-      const raw = norm.replace(/\/upload\/[^/]+\/v/, '/upload/v');
+      const raw = src.replace(/\/upload\/[^/]+\/v/, '/upload/v');
       if (!list.includes(raw)) list.push(raw);
       if (!list.includes(src)) list.push(src);
       if (src.toLowerCase().endsWith('.webp')) {
@@ -44,7 +39,7 @@ const CachedImage: React.FC<CachedImageProps> = ({
       }
     }
     return list;
-  }, [src, cachedSrc]);
+  }, [src]);
 
   useEffect(() => {
     setImageError(false);
@@ -52,13 +47,13 @@ const CachedImage: React.FC<CachedImageProps> = ({
     setFallbackIndex(0);
   }, [src]);
 
+  const displaySrc = fallbackCandidates[fallbackIndex] || null;
+
   useEffect(() => {
     if (imgRef.current && imgRef.current.complete && imgRef.current.naturalWidth > 1) {
       setIsLoaded(true);
     }
-  }, [fallbackIndex, cachedSrc]);
-
-  const displaySrc = fallbackCandidates[fallbackIndex] || null;
+  }, [fallbackIndex, displaySrc]);
 
   const handleImageError = (e?: React.SyntheticEvent<HTMLImageElement, Event>) => {
     if (fallbackIndex + 1 < fallbackCandidates.length) {
@@ -71,8 +66,8 @@ const CachedImage: React.FC<CachedImageProps> = ({
     }
   };
 
-  const aspectRatioStyle = props.width && props.height 
-    ? { aspectRatio: `${props.width} / ${props.height}` } 
+  const aspectRatioStyle = props.width && props.height
+    ? { aspectRatio: `${props.width} / ${props.height}` }
     : {};
 
   if (!displaySrc || imageError) {
@@ -103,7 +98,7 @@ const CachedImage: React.FC<CachedImageProps> = ({
       )}
       <img
         ref={imgRef}
-        key={displaySrc}
+        key={fallbackIndex}
         src={displaySrc}
         alt={alt}
         referrerPolicy="no-referrer"
@@ -122,8 +117,8 @@ const CachedImage: React.FC<CachedImageProps> = ({
           handleImageError(e);
         }}
         className={`w-full h-full object-cover relative z-10 transition-all duration-700 ease-out transform-gpu ${
-          isLoaded 
-            ? 'blur-0 scale-100 opacity-100' 
+          isLoaded
+            ? 'blur-0 scale-100 opacity-100'
             : 'blur-md scale-105 opacity-0'
         } ${imageClassName || ''}`}
         {...props}

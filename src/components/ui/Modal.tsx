@@ -4,20 +4,20 @@ import Button from './Button';
 import CachedImage from './CachedImage';
 import { hapticFeedback } from '../../utils/haptics';
 
-interface ModalButton { 
+export interface ModalButton { 
   text: string; 
-  type?: "primary" | "secondary" | "danger" | "outline" | "warning" | "custom"; 
-  onClick: (e?: any) => void; 
+  type?: "primary" | "secondary" | "danger" | "warning" | "outline" | "custom"; 
+  onClick?: ((close: () => void) => void | Promise<void>) | ((e?: React.MouseEvent) => void); 
   className?: string;
   loading?: boolean;
 }
 
-interface ModalProps { 
+export interface ModalProps { 
   isOpen: boolean; 
   onClose: (fromButton?: boolean) => void; 
   title?: string; 
   message?: string; 
-  icon?: string; 
+  icon?: React.ReactNode | string; 
   iconColor?: string; 
   image?: string; 
   imageAlt?: string; 
@@ -30,6 +30,7 @@ interface ModalProps {
   children?: React.ReactNode; 
   maxWidth?: string;
   className?: string;
+  showCloseButton?: boolean;
 }
 
 const Modal: React.FC<ModalProps> = ({
@@ -49,7 +50,8 @@ const Modal: React.FC<ModalProps> = ({
   isClosing = false,
   children,
   maxWidth,
-  className = ''
+  className = '',
+  showCloseButton = false
 }) => {
   const [mounted, setMounted] = useState(false);
   const [dragY, setDragY] = useState(0);
@@ -120,15 +122,29 @@ const Modal: React.FC<ModalProps> = ({
       onClick={() => onClose(false)}
     >
       <div 
-        className={`custom-alert-box relative w-full ${maxWidth || 'max-w-lg sm:max-w-md'} rounded-t-3xl rounded-b-none sm:rounded-3xl border-t sm:border border-white/20 dark:border-white/10 p-6 pb-8 sm:p-6 shadow-2xl pb-safe transition-transform duration-200 ease-out ${isClosing ? 'translate-y-full sm:scale-95 sm:translate-y-0 opacity-0' : 'animate-slide-up sm:animate-scale-up'} ${className}`}
+        className={`custom-alert-box relative w-full ${maxWidth || 'max-w-lg sm:max-w-md'} max-h-[92vh] overflow-y-auto scrollbar-hide rounded-t-3xl rounded-b-none sm:rounded-3xl sm:rounded-b-3xl border-t sm:border border-white/20 dark:border-white/10 p-6 pb-8 sm:p-6 shadow-2xl pb-safe transition-transform duration-200 ease-out ${isClosing ? 'translate-y-full sm:scale-95 sm:translate-y-0 opacity-0' : 'animate-slide-up sm:animate-scale-up'} ${className}`}
         style={{
           transform: dragY > 0 ? `translateY(${dragY}px)` : undefined,
           transition: isDragging ? 'none' : 'transform 0.2s cubic-bezier(0.16, 1, 0.3, 1)'
         }}
         onClick={(e) => e.stopPropagation()}
       >
+        {showCloseButton && (
+          <button
+            type="button"
+            onClick={() => {
+              hapticFeedback.light();
+              onClose(false);
+            }}
+            className="absolute top-4 right-4 w-8 h-8 rounded-full bg-gray-100 dark:bg-gray-800 text-gray-500 hover:text-gray-900 dark:hover:text-white flex items-center justify-center active:scale-95 transition-all z-20"
+            aria-label="Close"
+          >
+            <i className="fa-solid fa-xmark text-sm"></i>
+          </button>
+        )}
+
         <div 
-          className="w-full flex justify-center pt-1 pb-3 cursor-grab active:cursor-grabbing sm:hidden touch-none select-none shrink-0"
+          className="w-full flex justify-center pt-1 pb-3 cursor-grab active:cursor-grabbing sm:hidden touch-none select-none"
           onTouchStart={handleTouchStart}
           onTouchMove={handleTouchMove}
           onTouchEnd={handleTouchEnd}
@@ -152,17 +168,19 @@ const Modal: React.FC<ModalProps> = ({
                   ? 'bg-emerald-50/80 dark:bg-emerald-950/40 border border-emerald-100 dark:border-emerald-800/40'
                   : iconColor?.includes('red')
                   ? 'bg-red-50/80 dark:bg-red-950/40 border border-red-100 dark:border-red-800/40'
-                  : iconColor?.includes('amber') || iconColor?.includes('orange') || iconColor?.includes('yellow')
-                  ? 'bg-amber-50/80 dark:bg-amber-950/40 border border-amber-100 dark:border-amber-800/40'
                   : 'bg-blue-50/80 dark:bg-blue-900/20 border border-blue-100 dark:border-blue-800/40'
               } shadow-inner`}>
-                <i className={`${icon.includes('fa-brands') ? icon : 'fa-solid ' + icon} ${iconColor} text-2xl`}></i>
+                {React.isValidElement(icon) ? (
+                  icon
+                ) : typeof icon === 'string' ? (
+                  <i className={`${icon.includes('fa-brands') ? icon : 'fa-solid ' + icon} ${iconColor} text-2xl`}></i>
+                ) : null}
               </div>
             ) : null}
             {title ? <h3 className="text-xl font-bold text-gray-800 dark:text-white mb-2">{title}</h3> : null}
             {message && (
               <div 
-                className="text-gray-600 dark:text-gray-300 text-sm leading-relaxed mb-4 text-left p-3.5 bg-gray-50/90 dark:bg-gray-800/50 rounded-2xl border border-gray-100 dark:border-gray-700/50" 
+                className="text-gray-600 dark:text-gray-300 text-sm leading-relaxed mb-4 text-left p-3.5 bg-gray-50/90 dark:bg-gray-800/50 rounded-2xl border border-gray-100 dark:border-gray-700/50 font-medium" 
                 dangerouslySetInnerHTML={{ __html: message }}
               />
             )}
@@ -173,9 +191,9 @@ const Modal: React.FC<ModalProps> = ({
         )}
         
         {buttons && buttons.length > 0 ? (
-          <div className={`flex ${buttons.length === 2 ? 'gap-2.5 sm:gap-3' : 'flex-col gap-2.5'} w-full mt-4`}>
+          <div className={`flex ${buttons.length === 2 ? 'flex-col sm:flex-row gap-2.5 sm:gap-3' : 'flex-col gap-2.5'} w-full mt-4`}>
             {buttons.map((btn, idx) => {
-              let btnClass = `${buttons.length === 2 ? 'flex-1' : 'w-full'} h-11 sm:h-12 rounded-2xl font-bold transition-all active:scale-[0.98] flex items-center justify-center text-sm shadow-sm `;
+              let btnClass = `${buttons.length === 2 ? 'w-full sm:flex-1' : 'w-full'} h-12 rounded-2xl font-bold transition-all active:scale-[0.98] flex items-center justify-center text-sm shadow-sm `;
               if (btn.type === 'primary') {
                 btnClass += "text-white bg-blue-600 hover:bg-blue-700 shadow-blue-500/20";
               } else if (btn.type === 'danger' || btn.text?.includes('বাতিল')) {
@@ -187,36 +205,13 @@ const Modal: React.FC<ModalProps> = ({
               }
 
               if (buttons.length === 2) {
-                const b0 = buttons[0];
-                const b1 = buttons[1];
-                const other = idx === 0 ? b1 : b0;
-
-                const isExplicitAction = (b: ModalButton) =>
-                  b.type === 'primary' || b.type === 'danger' || b.type === 'warning' || b.type === 'custom';
-                const isExplicitCancel = (b: ModalButton) =>
-                  b.type === 'secondary' || b.type === 'outline';
-
-                const hasCancelText = (text?: string) =>
-                  Boolean(text && /^(বাতিল|বাতিল করুন|না\b|বাদ দিন|পরে\b|পরে করবো|ফিরে যান|ফিরে আসুন|cancel|close|dismiss|skip|এড়িয়ে যান)/i.test(text.trim()) && !/^(হ্যাঁ|yes|confirm)/i.test(text.trim()));
-
-                let isCancel = false;
-                if (isExplicitAction(btn) && !isExplicitAction(other)) {
-                  isCancel = false;
-                } else if (isExplicitCancel(btn) && !isExplicitCancel(other)) {
-                  isCancel = true;
-                } else if (isExplicitAction(other) && !isExplicitAction(btn)) {
-                  isCancel = true;
-                } else if (isExplicitCancel(other) && !isExplicitCancel(btn)) {
-                  isCancel = false;
-                } else if (hasCancelText(btn.text) && !hasCancelText(other.text)) {
-                  isCancel = true;
-                } else if (hasCancelText(other.text) && !hasCancelText(btn.text)) {
-                  isCancel = false;
-                } else {
-                  isCancel = idx === 0;
-                }
-
-                btnClass += isCancel ? " order-1" : " order-2";
+                const isCancel =
+                  btn.type === 'secondary' ||
+                  btn.type === 'outline' ||
+                  (btn.text && /বাতিল|না\b|cancel|close|বন্ধ/i.test(btn.text)) ||
+                  (idx === 0 && buttons[1]?.type === 'primary');
+                
+                btnClass += isCancel ? " order-2 sm:order-1" : " order-1 sm:order-2";
               }
 
               if (btn.className) {
@@ -226,11 +221,13 @@ const Modal: React.FC<ModalProps> = ({
               return (
                 <Button 
                   key={idx} 
+                  variant="custom"
+                  size="custom"
                   isLoading={btn.loading}
                   onClick={async (e) => { 
                     e.stopPropagation(); 
                     hapticFeedback.light();
-                    if (btn.onClick) await btn.onClick(() => onClose(true)); 
+                    if (btn.onClick) await (btn.onClick as any)(() => onClose(true)); 
                     else onClose(true); 
                   }} 
                   className={btnClass}
@@ -242,31 +239,35 @@ const Modal: React.FC<ModalProps> = ({
           </div>
         ) : (
           (confirmText || cancelText) && (
-            <div className="flex gap-2.5 sm:gap-3 w-full mt-4">
-              {cancelText && (
-                <Button 
-                  onClick={async (e) => { 
-                    e.stopPropagation(); 
-                    hapticFeedback.light();
-                    if (onCancel) await onCancel(); 
-                    onClose(true); 
-                  }} 
-                  className="flex-1 h-11 sm:h-12 rounded-2xl bg-red-50 hover:bg-red-100 dark:bg-red-950/40 dark:hover:bg-red-900/50 text-red-600 dark:text-red-400 border border-red-200/60 dark:border-red-900/40 font-bold transition-all active:scale-[0.98] text-sm"
-                >
-                  {cancelText}
-                </Button>
-              )}
+            <div className="flex flex-col sm:flex-row gap-2.5 sm:gap-3 w-full mt-4">
               {confirmText && (
                 <Button 
+                  variant="custom"
+                  size="custom"
                   onClick={async (e) => { 
                     e.stopPropagation(); 
                     hapticFeedback.light();
                     if (onConfirm) await onConfirm(); 
                     onClose(true); 
                   }} 
-                  className="flex-1 h-11 sm:h-12 rounded-2xl font-bold text-white bg-blue-600 hover:bg-blue-700 shadow-blue-500/20 transition-all active:scale-[0.98] text-sm"
+                  className="w-full sm:flex-1 h-12 rounded-2xl font-bold text-white bg-blue-600 hover:bg-blue-700 shadow-blue-500/20 transition-all active:scale-[0.98] text-sm order-1 sm:order-2"
                 >
                   {confirmText}
+                </Button>
+              )}
+              {cancelText && (
+                <Button 
+                  variant="custom"
+                  size="custom"
+                  onClick={async (e) => { 
+                    e.stopPropagation(); 
+                    hapticFeedback.light();
+                    if (onCancel) await onCancel(); 
+                    onClose(true); 
+                  }} 
+                  className="w-full sm:flex-1 h-12 rounded-2xl bg-red-50 hover:bg-red-100 dark:bg-red-950/40 dark:hover:bg-red-900/50 text-red-600 dark:text-red-400 border border-red-200/60 dark:border-red-900/40 font-bold transition-all active:scale-[0.98] text-sm order-2 sm:order-1"
+                >
+                  {cancelText}
                 </Button>
               )}
             </div>
@@ -280,5 +281,3 @@ const Modal: React.FC<ModalProps> = ({
 };
 
 export default Modal;
-
-

@@ -7,6 +7,7 @@ export interface SegmentedControlOption {
   icon?: React.ReactNode;
   badge?: React.ReactNode;
   disabled?: boolean;
+  activeColor?: string;
 }
 
 export interface SegmentedControlProps {
@@ -20,19 +21,21 @@ export interface SegmentedControlProps {
   fullWidth?: boolean;
 }
 
-export default function SegmentedControl({
+export const SegmentedControl: React.FC<SegmentedControlProps> = ({
   options,
   activeId,
   onChange,
   className = '',
   size = 'md',
-  scrollable = true,
+  scrollable,
   color = 'primary',
   fullWidth = true
-}: SegmentedControlProps) {
+}) => {
+  const isScrollable = scrollable !== undefined ? scrollable : options.length > 4;
   const containerRef = useRef<HTMLDivElement>(null);
   const buttonRefs = useRef<Record<string, HTMLButtonElement | null>>({});
   const isInitialMount = useRef(true);
+  const [hasAnimated, setHasAnimated] = useState(false);
 
   const [indicator, setIndicator] = useState<{
     left: number;
@@ -66,7 +69,7 @@ export default function SegmentedControl({
 
     const container = containerRef.current;
     const activeBtn = buttonRefs.current[activeId];
-    if (container && activeBtn && scrollable) {
+    if (container && activeBtn && isScrollable) {
       const containerWidth = container.clientWidth;
       const targetScrollLeft = activeBtn.offsetLeft - (containerWidth / 2) + (activeBtn.offsetWidth / 2);
       if (isInitialMount.current) {
@@ -79,7 +82,14 @@ export default function SegmentedControl({
         });
       }
     }
-  }, [activeId, updateIndicator, scrollable]);
+  }, [activeId, updateIndicator, isScrollable]);
+
+  useEffect(() => {
+    const frame = requestAnimationFrame(() => {
+      setHasAnimated(true);
+    });
+    return () => cancelAnimationFrame(frame);
+  }, []);
 
   useEffect(() => {
     const container = containerRef.current;
@@ -107,25 +117,25 @@ export default function SegmentedControl({
 
   const sizeClasses = {
     xs: {
-      button: 'py-1 px-2.5 text-[11px] gap-1',
+      button: 'py-1.5 px-2.5 text-[11px] gap-1',
       icon: 'w-3 h-3',
-      container: 'p-1 rounded-xl',
-      pill: 'rounded-[8px]'
+      container: 'p-1 rounded-lg',
+      pill: 'rounded-md'
     },
     sm: {
-      button: 'py-1.5 sm:py-2 px-3 sm:px-3.5 text-xs sm:text-[13px] gap-1.5',
+      button: 'py-2.5 px-3.5 text-xs font-bold gap-1.5',
       icon: 'w-3.5 h-3.5',
-      container: 'p-1 rounded-2xl',
-      pill: 'rounded-xl'
+      container: 'p-1 rounded-xl',
+      pill: 'rounded-lg'
     },
     md: {
-      button: 'py-2 sm:py-2.5 px-3.5 sm:px-4 text-xs sm:text-sm gap-2',
+      button: 'py-3 px-4 text-xs sm:text-sm font-bold gap-2',
       icon: 'w-4 h-4',
-      container: 'p-1 rounded-2xl',
-      pill: 'rounded-xl'
+      container: 'p-1 rounded-xl',
+      pill: 'rounded-lg'
     },
     lg: {
-      button: 'py-2.5 sm:py-3 px-4 sm:px-5 text-sm sm:text-base gap-2',
+      button: 'py-3.5 px-5 text-sm sm:text-base font-bold gap-2',
       icon: 'w-4.5 h-4.5',
       container: 'p-1.5 rounded-2xl',
       pill: 'rounded-xl'
@@ -133,25 +143,25 @@ export default function SegmentedControl({
   }[size];
 
   const activeTextColor = {
-    emerald: 'text-emerald-700 ',
-    primary: 'text-blue-600 ',
-    blue: 'text-blue-600 ',
-    rose: 'text-rose-600 ',
-    red: 'text-red-600 ',
-    amber: 'text-amber-700 ',
-    indigo: 'text-indigo-600 '
-  }[color] || 'text-blue-600 ';
+    rose: 'text-rose-600 dark:text-rose-400',
+    primary: 'text-rose-600 dark:text-rose-400',
+    blue: 'text-blue-600 dark:text-blue-400',
+    emerald: 'text-emerald-700 dark:text-emerald-400',
+    red: 'text-red-600 dark:text-red-400',
+    amber: 'text-amber-700 dark:text-amber-400',
+    indigo: 'text-indigo-600 dark:text-indigo-400'
+  }[color] || 'text-rose-600 dark:text-rose-400';
 
   return (
     <div
       ref={containerRef}
-      className={`relative bg-gray-100  backdrop-blur-md border border-gray-200/60  shadow-inner select-none font-anek ${
+      className={`relative bg-gray-100 dark:bg-gray-800 select-none font-anek ${
         sizeClasses.container
       } ${
-        scrollable ? 'overflow-x-auto scrollbar-hide touch-pan-x' : 'overflow-hidden'
+        isScrollable ? 'overflow-x-auto scrollbar-hide touch-pan-x' : 'overflow-hidden'
       } ${className}`}
     >
-      <div className={`relative flex items-center gap-1 ${scrollable ? 'min-w-full w-max' : 'w-full'}`}>
+      <div className={`relative flex items-center gap-1 ${isScrollable ? 'min-w-full w-max' : 'w-full'}`}>
         <div
           aria-hidden="true"
           style={{
@@ -160,11 +170,15 @@ export default function SegmentedControl({
             height: `${indicator.height}px`,
             opacity: indicator.ready ? 1 : 0
           }}
-          className={`absolute top-0 left-0 bg-white  ${sizeClasses.pill} shadow-[0_1px_3px_rgba(0,0,0,0.1),0_1px_2px_rgba(0,0,0,0.06)] (0,0,0,0.4)] pointer-events-none transition-[transform,width,height,opacity] duration-250 ease-[cubic-bezier(0.25,1,0.5,1)] will-change-[transform,width]`}
+          className={`absolute top-0 left-0 bg-white dark:bg-[#2C2C2E] ${sizeClasses.pill} shadow-xs pointer-events-none ${
+            hasAnimated ? 'transition-[transform,width,height,opacity] duration-250 ease-[cubic-bezier(0.25,1,0.5,1)]' : 'transition-none'
+          } will-change-[transform,width]`}
         />
 
         {options.map((option) => {
           const isActive = option.id === activeId;
+          const itemActiveColor = option.activeColor || activeTextColor;
+
           return (
             <button
               key={option.id}
@@ -175,15 +189,15 @@ export default function SegmentedControl({
               disabled={option.disabled}
               onClick={() => handleSelect(option.id, option.disabled)}
               className={`relative z-10 shrink-0 ${
-                fullWidth ? (scrollable ? 'flex-1 min-w-fit' : 'flex-1 min-w-0') : ''
+                fullWidth ? (isScrollable ? 'flex-1 min-w-fit' : 'flex-1 min-w-0') : ''
               } flex items-center justify-center font-bold cursor-pointer select-none transition-colors duration-200 active:scale-[0.98] ${
                 sizeClasses.button
               } ${sizeClasses.pill} ${
                 option.disabled ? 'opacity-40 cursor-not-allowed' : ''
               } ${
                 isActive
-                  ? activeTextColor
-                  : 'text-gray-500  hover:text-gray-800 :text-gray-200'
+                  ? itemActiveColor
+                  : 'text-gray-500 dark:text-gray-400 hover:text-gray-700 dark:hover:text-gray-200'
               }`}
             >
               {option.icon && (
@@ -205,6 +219,9 @@ export default function SegmentedControl({
       </div>
     </div>
   );
-}
+};
 
-
+export default SegmentedControl;
+export const TabBar = SegmentedControl;
+export type TabBarOption = SegmentedControlOption;
+export type TabBarProps = SegmentedControlProps;

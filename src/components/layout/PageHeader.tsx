@@ -1,6 +1,8 @@
 import React from 'react';
 import Button from '../ui/Button';
-import { useRouter } from 'next/navigation';
+import { useNavigate } from 'react-router-dom';
+import { useLanguage } from '../../hooks/useLanguage';
+import { safeNavigateBack } from '../../utils/navigation';
 import { hapticFeedback } from '../../utils/haptics';
 
 interface PageHeaderProps {
@@ -20,25 +22,28 @@ export default function PageHeader({
   fallbackPath = '/',
   rightElement
 }: PageHeaderProps) {
-  const router = useRouter();
+  const navigate = useNavigate();
+  const { t } = useLanguage();
 
   const handleBack = () => {
     hapticFeedback.light();
     if (onBack) {
       onBack();
     } else {
-      router.back();
+      safeNavigateBack(navigate, fallbackPath);
     }
   };
 
+  const displayTitle = typeof title === 'string' ? t(title, title) : title;
+
   return (
-    <header className={`sub-page-header min-h-[60px] sm:min-h-[65px] flex items-center px-4 border-b border-white/10 ${className}`}>
+    <header className={`sub-page-header min-h-[60px] sm:min-h-[65px] ${className}`}>
       {showBack && (
-        <button onClick={handleBack} className="w-10 h-10 flex items-center justify-center rounded-full hover:bg-white/10 text-white mr-3 transition-colors">
+        <Button onClick={handleBack} className="back-btn">
           <i className="fa-solid fa-arrow-left text-xl"></i>
-        </button>
+        </Button>
       )}
-      <h1 className="text-lg font-bold text-white flex-1">{title}</h1>
+      <h1 className={!showBack && !rightElement ? '!pr-0' : ''}>{displayTitle}</h1>
       {rightElement}
     </header>
   );
