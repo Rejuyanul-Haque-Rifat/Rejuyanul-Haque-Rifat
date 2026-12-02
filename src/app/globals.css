@@ -2,6 +2,78 @@
 @source "./**/*.js";
 @custom-variant dark (&:where(.dark, .dark *));
 
+@font-face {
+  font-family: 'Anek Bangla';
+  font-style: normal;
+  font-weight: 100 700;
+  font-display: swap;
+  src: url('/fonts/anek-bangla-latin-700.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Anek Bangla';
+  font-style: normal;
+  font-weight: 800 900;
+  font-display: swap;
+  src: url('/fonts/anek-bangla-latin-800.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Anek Bangla';
+  font-style: normal;
+  font-weight: 100 700;
+  font-display: swap;
+  src: url('/fonts/anek-bangla-bengali-700.woff2') format('woff2');
+  unicode-range: U+0964-0965, U+0980-09FE, U+200C-200D, U+20B9, U+25CC;
+}
+
+@font-face {
+  font-family: 'Anek Bangla';
+  font-style: normal;
+  font-weight: 800 900;
+  font-display: swap;
+  src: url('/fonts/anek-bangla-bengali-800.woff2') format('woff2');
+  unicode-range: U+0964-0965, U+0980-09FE, U+200C-200D, U+20B9, U+25CC;
+}
+
+@font-face {
+  font-family: 'Anek_Bangla';
+  font-style: normal;
+  font-weight: 100 700;
+  font-display: swap;
+  src: url('/fonts/anek-bangla-latin-700.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Anek_Bangla';
+  font-style: normal;
+  font-weight: 800 900;
+  font-display: swap;
+  src: url('/fonts/anek-bangla-latin-800.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Anek_Bangla';
+  font-style: normal;
+  font-weight: 100 700;
+  font-display: swap;
+  src: url('/fonts/anek-bangla-bengali-700.woff2') format('woff2');
+  unicode-range: U+0964-0965, U+0980-09FE, U+200C-200D, U+20B9, U+25CC;
+}
+
+@font-face {
+  font-family: 'Anek_Bangla';
+  font-style: normal;
+  font-weight: 800 900;
+  font-display: swap;
+  src: url('/fonts/anek-bangla-bengali-800.woff2') format('woff2');
+  unicode-range: U+0964-0965, U+0980-09FE, U+200C-200D, U+20B9, U+25CC;
+}
+
 @theme {
   --color-electric: #0ea5e9;
   --color-neon: #06b6d4;
@@ -11,7 +83,17 @@
   --color-darkSurface: #04091a;
   --color-lightBase: #f4f7fb;
   --color-lightSurface: #ffffff;
-  --font-sans: "Hind Siliguri", sans-serif;
+  --font-sans: "Anek Bangla", "Anek_Bangla", sans-serif;
+  --font-bangla: "Anek Bangla", "Anek_Bangla", sans-serif;
+  --font-anek: "Anek Bangla", "Anek_Bangla", sans-serif;
+}
+
+:root {
+  --font-anek: "Anek Bangla", "Anek_Bangla", sans-serif;
+}
+
+html, body, button, input, optgroup, select, textarea {
+  font-family: "Anek Bangla", "Anek_Bangla", sans-serif;
 }
 
 body {
@@ -225,7 +307,9 @@ body {
 .form-input:not(:placeholder-shown):not(.input-error),
 .form-textarea:focus:not(.input-error),
 .form-textarea:not(:placeholder-shown):not(.input-error) {
-    @apply border-transparent ring-2 ring-emerald-500/40 outline-none shadow-none;
+    border-color: transparent;
+    box-shadow: 0 0 0 2px rgba(2, 132, 199, 0.4);
+    outline: none;
 }
 
 .form-input.input-error:focus,
@@ -256,7 +340,24 @@ body {
 }
 
 .input-group label, .form-group label, .input-wrapper label, .input-box label, .floating-label {
-    @apply absolute left-[14px] top-1/2 -translate-y-1/2 bg-white dark:bg-gray-800 px-1.5 text-[14px] text-slate-400 transition-all duration-150 ease-out origin-top-left pointer-events-none z-10 m-0 leading-none rounded;
+    position: absolute;
+    left: 14px;
+    top: 50%;
+    transform: translateY(-50%);
+    translate: none;
+    scale: none;
+    background-color: #ffffff;
+    padding: 0 5px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #94a3b8;
+    transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+    transform-origin: top left;
+    pointer-events: none;
+    z-index: 10;
+    margin: 0;
+    line-height: 1.2;
+    border-radius: 0.25rem;
 }
 
 .form-input:focus ~ label,
@@ -265,7 +366,11 @@ body {
 .form-textarea:not(:placeholder-shown) ~ label,
 .form-input:focus ~ .floating-label,
 .form-input:not(:placeholder-shown) ~ .floating-label {
-    @apply top-0 -translate-y-1/2 scale-[0.85] font-bold;
+    top: 0;
+    transform: translateY(-50%) scale(0.85);
+    translate: none;
+    scale: none;
+    font-weight: 600;
 }
 
 .form-input:focus ~ label,
@@ -278,14 +383,14 @@ body {
 .form-textarea:not(:placeholder-shown) ~ .floating-label,
 .floating-group:focus-within .floating-label,
 .floating-group:focus-within label {
-    @apply text-emerald-400 dark:text-emerald-400;
+    @apply text-sky-600 dark:text-sky-400;
 }
 
   .form-input.input-error ~ label,
   .form-textarea.input-error ~ label,
   .form-input.input-error ~ .floating-label,
   .form-textarea.input-error ~ .floating-label {
-      @apply top-0 -translate-y-1/2 scale-[0.85] font-bold !text-red-500 dark:!text-red-500;
+    color: #ef4444;
   }
 
 .input-group-card {
@@ -303,7 +408,7 @@ body {
 
 .form-input.has-icon ~ .floating-label,
 .form-input.has-icon ~ label {
-  @apply left-10;
+  left: 38px;
 }
 
 .form-input-icon {
@@ -320,7 +425,7 @@ body {
 .form-input:focus ~ .form-input-icon,
 .form-input:not(:placeholder-shown) ~ .form-input-icon,
 .floating-group:focus-within .form-input-icon {
-  @apply text-emerald-400 dark:text-emerald-400;
+  @apply text-sky-600 dark:text-sky-400;
 }
 
 .form-input.input-error ~ .form-input-icon,

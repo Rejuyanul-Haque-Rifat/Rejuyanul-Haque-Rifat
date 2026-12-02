@@ -59,9 +59,8 @@ export default function RootLayout({ children }: { children: ReactNode }) {
           }}
         />
         <meta name="google-site-verification" content="ISyCx1WlVgg780N2ixKIof2gfRdD5zyUWHZjkxeG7eM" />
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+        <link rel="preload" as="font" type="font/woff2" href="/fonts/anek-bangla-latin-800.woff2" crossOrigin="anonymous" />
+        <link rel="preload" as="font" type="font/woff2" href="/fonts/anek-bangla-bengali-800.woff2" crossOrigin="anonymous" />
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
         <script
           type="application/ld+json"

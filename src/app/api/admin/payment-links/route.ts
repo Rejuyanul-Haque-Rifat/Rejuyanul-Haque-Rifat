@@ -14,12 +14,12 @@ const DURATION_MULTIPLIERS: Record<string, number> = {
 };
 
 export async function GET(req: Request) {
-  const admin = await verifyAdminRequest(req);
-  if (!admin) {
-    return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
-  }
-
   try {
+    const admin = await verifyAdminRequest(req);
+    if (!admin) {
+      return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
+    }
+
     const [linksSnap, secretsSnap] = await Promise.all([
       adminDb.ref('payment_links').once('value'),
       adminDb.ref('payment_link_secrets').once('value')
@@ -68,12 +68,12 @@ export async function GET(req: Request) {
 }
 
 export async function POST(req: Request) {
-  const admin = await verifyAdminRequest(req);
-  if (!admin) {
-    return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
-  }
-
   try {
+    const admin = await verifyAdminRequest(req);
+    if (!admin) {
+      return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
+    }
+
     const body = await req.json();
     const headline = String(body?.headline || '').trim();
     const tagline = String(body?.tagline || '').trim();

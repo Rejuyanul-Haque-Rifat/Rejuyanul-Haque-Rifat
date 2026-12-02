@@ -7,12 +7,12 @@ export async function PATCH(
   req: Request,
   context: { params: Promise<{ id: string }> }
 ) {
-  const admin = await verifyAdminRequest(req);
-  if (!admin) {
-    return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
-  }
-
   try {
+    const admin = await verifyAdminRequest(req);
+    if (!admin) {
+      return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
+    }
+
     const { id } = await context.params;
     if (!isValidPaymentHashFormat(id)) {
       return NextResponse.json({ error: 'Invalid payment link ID' }, { status: 400 });
@@ -96,12 +96,12 @@ export async function DELETE(
   req: Request,
   context: { params: Promise<{ id: string }> }
 ) {
-  const admin = await verifyAdminRequest(req);
-  if (!admin) {
-    return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
-  }
-
   try {
+    const admin = await verifyAdminRequest(req);
+    if (!admin) {
+      return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
+    }
+
     const { id } = await context.params;
     if (!isValidPaymentHashFormat(id)) {
       return NextResponse.json({ error: 'Invalid payment link ID' }, { status: 400 });

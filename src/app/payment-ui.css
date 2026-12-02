@@ -1,129 +1,3 @@
-@font-face {
-  font-family: 'Anek Bangla';
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-  src: url('/fonts/anek-bangla-latin-700.woff2') format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-
-@font-face {
-  font-family: 'Anek Bangla';
-  font-style: normal;
-  font-weight: 500;
-  font-display: swap;
-  src: url('/fonts/anek-bangla-latin-700.woff2') format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-
-@font-face {
-  font-family: 'Anek Bangla';
-  font-style: normal;
-  font-weight: 600;
-  font-display: swap;
-  src: url('/fonts/anek-bangla-latin-700.woff2') format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-
-@font-face {
-  font-family: 'Anek Bangla';
-  font-style: normal;
-  font-weight: 700;
-  font-display: swap;
-  src: url('/fonts/anek-bangla-latin-700.woff2') format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-
-@font-face {
-  font-family: 'Anek Bangla';
-  font-style: normal;
-  font-weight: 800;
-  font-display: swap;
-  src: url('/fonts/anek-bangla-latin-800.woff2') format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-
-@font-face {
-  font-family: 'Anek Bangla';
-  font-style: normal;
-  font-weight: 900;
-  font-display: swap;
-  src: url('/fonts/anek-bangla-latin-800.woff2') format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-
-@font-face {
-  font-family: 'Anek Bangla';
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-  src: url('/fonts/anek-bangla-bengali-700.woff2') format('woff2');
-  unicode-range: U+0964-0965, U+0980-09FE, U+200C-200D, U+20B9, U+25CC;
-}
-
-@font-face {
-  font-family: 'Anek Bangla';
-  font-style: normal;
-  font-weight: 500;
-  font-display: swap;
-  src: url('/fonts/anek-bangla-bengali-700.woff2') format('woff2');
-  unicode-range: U+0964-0965, U+0980-09FE, U+200C-200D, U+20B9, U+25CC;
-}
-
-@font-face {
-  font-family: 'Anek Bangla';
-  font-style: normal;
-  font-weight: 600;
-  font-display: swap;
-  src: url('/fonts/anek-bangla-bengali-700.woff2') format('woff2');
-  unicode-range: U+0964-0965, U+0980-09FE, U+200C-200D, U+20B9, U+25CC;
-}
-
-@font-face {
-  font-family: 'Anek Bangla';
-  font-style: normal;
-  font-weight: 700;
-  font-display: swap;
-  src: url('/fonts/anek-bangla-bengali-700.woff2') format('woff2');
-  unicode-range: U+0964-0965, U+0980-09FE, U+200C-200D, U+20B9, U+25CC;
-}
-
-@font-face {
-  font-family: 'Anek Bangla';
-  font-style: normal;
-  font-weight: 800;
-  font-display: swap;
-  src: url('/fonts/anek-bangla-bengali-800.woff2') format('woff2');
-  unicode-range: U+0964-0965, U+0980-09FE, U+200C-200D, U+20B9, U+25CC;
-}
-
-@font-face {
-  font-family: 'Anek Bangla';
-  font-style: normal;
-  font-weight: 900;
-  font-display: swap;
-  src: url('/fonts/anek-bangla-bengali-800.woff2') format('woff2');
-  unicode-range: U+0964-0965, U+0980-09FE, U+200C-200D, U+20B9, U+25CC;
-}
-
-@font-face {
-  font-family: 'Anek_Bangla';
-  font-style: normal;
-  font-weight: 400 900;
-  font-display: swap;
-  src: local('Anek Bangla'), url('/fonts/anek-bangla-latin-700.woff2') format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-
-@font-face {
-  font-family: 'Anek_Bangla';
-  font-style: normal;
-  font-weight: 400 900;
-  font-display: swap;
-  src: local('Anek Bangla'), url('/fonts/anek-bangla-bengali-700.woff2') format('woff2');
-  unicode-range: U+0964-0965, U+0980-09FE, U+200C-200D, U+20B9, U+25CC;
-}
-
 .campus-payment-scope {
   font-family: 'Anek Bangla', 'Anek_Bangla', sans-serif;
   -webkit-font-smoothing: antialiased;
@@ -243,6 +117,12 @@
   background-color: #374151;
 }
 
+.campus-payment-scope .floating-group {
+  position: relative;
+  width: 100%;
+  margin-bottom: 0;
+}
+
 .campus-payment-scope .form-input,
 .campus-payment-scope .form-textarea,
 .campus-payment-scope .form-select {
@@ -269,6 +149,50 @@
   color: #F1F5F9;
 }
 
+.campus-payment-scope .form-input:disabled,
+.campus-payment-scope .form-textarea:disabled,
+.campus-payment-scope .form-select:disabled {
+  background-color: #F8FAFC;
+  cursor: not-allowed;
+  opacity: 0.75;
+}
+
+.dark .campus-payment-scope .form-input:disabled,
+.dark .campus-payment-scope .form-textarea:disabled,
+.dark .campus-payment-scope .form-select:disabled {
+  background-color: #27272A;
+}
+
+.campus-payment-scope .form-input::placeholder,
+.campus-payment-scope .form-textarea::placeholder {
+  color: #94A3B8;
+  font-weight: 400;
+}
+
+.dark .campus-payment-scope .form-input::placeholder,
+.dark .campus-payment-scope .form-textarea::placeholder {
+  color: #64748B;
+}
+
+.campus-payment-scope .floating-group:has(.floating-label) .form-input::placeholder,
+.campus-payment-scope .floating-group:has(.floating-label) .form-textarea::placeholder {
+  color: transparent !important;
+  opacity: 0 !important;
+  transition: opacity 0.2s ease-out;
+}
+
+.campus-payment-scope .floating-group:has(.floating-label) .form-input:focus::placeholder,
+.campus-payment-scope .floating-group:has(.floating-label) .form-textarea:focus::placeholder {
+  color: #94A3B8 !important;
+  opacity: 0.45 !important;
+}
+
+.dark .campus-payment-scope .floating-group:has(.floating-label) .form-input:focus::placeholder,
+.dark .campus-payment-scope .floating-group:has(.floating-label) .form-textarea:focus::placeholder {
+  color: #64748B !important;
+  opacity: 0.45 !important;
+}
+
 .campus-payment-scope .form-input:focus:not(.input-error),
 .campus-payment-scope .form-input:not(:placeholder-shown):not(.input-error),
 .campus-payment-scope .form-textarea:focus:not(.input-error),
@@ -287,25 +211,62 @@
   box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.4) !important;
 }
 
+.campus-payment-scope .form-input.input-error,
+.campus-payment-scope .form-textarea.input-error {
+  border-color: transparent !important;
+  box-shadow: 0 0 0 2px #EF4444 !important;
+  background-color: rgba(239, 68, 68, 0.05) !important;
+}
+
+.campus-payment-scope .form-input.input-error:focus,
+.campus-payment-scope .form-textarea.input-error:focus {
+  border-color: transparent !important;
+  outline: none !important;
+  box-shadow: 0 0 0 2px rgba(239, 68, 68, 0.4) !important;
+}
+
 .campus-payment-scope .form-input.has-icon,
 .campus-payment-scope .form-textarea.has-icon {
   padding-left: 42px;
 }
 
-.campus-payment-scope .form-input.has-icon ~ .floating-label,
-.campus-payment-scope .form-textarea.has-icon ~ .floating-label {
-  left: 38px;
+.campus-payment-scope .floating-group.has-prefix .form-input {
+  padding-left: 72px;
 }
 
 .campus-payment-scope .floating-label {
-  background-color: #FFFFFF !important;
-  color: #94A3B8 !important;
+  position: absolute !important;
+  top: 50%;
+  left: 14px;
+  transform: translateY(-50%);
+  translate: none !important;
+  scale: none !important;
+  background-color: #FFFFFF;
+  padding: 0 5px;
+  font-size: 14px !important;
   font-weight: 600 !important;
+  line-height: 1.2 !important;
+  color: #94A3B8 !important;
+  pointer-events: none;
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+  z-index: 2;
+  transform-origin: top left;
+  margin: 0 !important;
+  border-radius: 0.25rem;
 }
 
 .dark .campus-payment-scope .floating-label {
-  background-color: #1C1C1E !important;
+  background-color: #1C1C1E;
   color: #71717A !important;
+}
+
+.campus-payment-scope .floating-group .form-textarea ~ .floating-label {
+  top: 22px;
+}
+
+.campus-payment-scope .form-input.has-icon ~ .floating-label,
+.campus-payment-scope .form-textarea.has-icon ~ .floating-label {
+  left: 38px;
 }
 
 .campus-payment-scope .form-input:focus ~ .floating-label,
@@ -316,6 +277,8 @@
 .campus-payment-scope .floating-group:focus-within .floating-label {
   top: 0 !important;
   transform: translateY(-50%) scale(0.85) !important;
+  translate: none !important;
+  scale: none !important;
   font-weight: 600 !important;
   color: #0284C7 !important;
 }
@@ -327,6 +290,24 @@
 .dark .campus-payment-scope .floating-group.has-prefix .floating-label,
 .dark .campus-payment-scope .floating-group:focus-within .floating-label {
   color: #38BDF8 !important;
+}
+
+.campus-payment-scope .form-input-icon {
+  position: absolute !important;
+  left: 14px !important;
+  top: 50% !important;
+  transform: translateY(-50%);
+  translate: none !important;
+  scale: none !important;
+  color: #94A3B8;
+  font-size: 15px !important;
+  pointer-events: none;
+  transition: color 0.15s ease-out, transform 0.15s ease-out;
+  z-index: 2;
+}
+
+.dark .campus-payment-scope .form-input-icon {
+  color: #71717A;
 }
 
 .campus-payment-scope .form-input:focus ~ .form-input-icon,
@@ -342,8 +323,15 @@
 }
 
 .campus-payment-scope .form-input.input-error ~ .floating-label,
-.campus-payment-scope .form-textarea.input-error ~ .floating-label {
+.campus-payment-scope .form-textarea.input-error ~ .floating-label,
+.campus-payment-scope .form-input.input-error ~ .form-input-icon,
+.campus-payment-scope .floating-group:has(.input-error) .form-input-icon {
   color: #EF4444 !important;
+}
+
+.campus-payment-scope .form-input-icon.error-shake,
+.campus-payment-scope .form-input.error-shake ~ .form-input-icon {
+  animation: iconShake 0.4s cubic-bezier(.36,.07,.19,.97) both;
 }
 
 @keyframes campusShimmerBtn {

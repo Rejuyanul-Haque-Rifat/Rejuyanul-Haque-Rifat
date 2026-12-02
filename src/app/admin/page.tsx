@@ -14,7 +14,6 @@ import {
   XCircle,
   RotateCcw,
   Trash2,
-  Search,
   Settings,
   RefreshCw,
   ShieldCheck,
@@ -29,6 +28,7 @@ import { toBn, formatBengaliDateTime } from '../../utils/helpers';
 import { hapticFeedback } from '../../utils/haptics';
 import Button from '../../components/ui/Button';
 import Input from '../../components/ui/Input';
+import SearchInput from '../../components/ui/SearchInput';
 import Badge from '../../components/ui/Badge';
 import SegmentedControl from '../../components/ui/SegmentedControl';
 import Skeleton from '../../components/ui/Skeleton';
@@ -634,14 +634,15 @@ export default function AdminPage() {
                   </div>
                 </div>
 
-                <div className="relative w-full sm:w-56">
-                  <Search className="w-3.5 h-3.5 text-gray-400 absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" />
-                  <input
-                    type="text"
+                <div className="w-full sm:w-64">
+                  <SearchInput
                     value={searchQuery}
-                    onChange={(e) => setSearchQuery(e.target.value)}
+                    onChange={setSearchQuery}
                     placeholder="খুঁজুন (শিরোনাম / TrxID)..."
-                    className="w-full pl-8 pr-3 py-2 rounded-xl bg-gray-100 dark:bg-white/[0.06] border border-transparent focus:border-[#0070E0] text-xs font-semibold text-gray-800 dark:text-gray-100 outline-none"
+                    color="blue"
+                    size="sm"
+                    rounded="xl"
+                    bgVariant="gray"
                   />
                 </div>
               </div>

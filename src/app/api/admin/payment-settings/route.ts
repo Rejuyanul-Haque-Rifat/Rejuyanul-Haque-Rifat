@@ -5,12 +5,12 @@ import { normalizePaymentSettings } from '../../../../lib/paymentDefaults';
 import { getServerPaymentSettings } from '../../../../lib/paymentServer';
 
 export async function GET(req: Request) {
-  const admin = await verifyAdminRequest(req);
-  if (!admin) {
-    return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
-  }
-
   try {
+    const admin = await verifyAdminRequest(req);
+    if (!admin) {
+      return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
+    }
+
     const settings = await getServerPaymentSettings();
     return NextResponse.json({ settings });
   } catch (error: any) {
@@ -19,12 +19,12 @@ export async function GET(req: Request) {
 }
 
 export async function PUT(req: Request) {
-  const admin = await verifyAdminRequest(req);
-  if (!admin) {
-    return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
-  }
-
   try {
+    const admin = await verifyAdminRequest(req);
+    if (!admin) {
+      return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
+    }
+
     const body = await req.json();
     const current = await getServerPaymentSettings();
     const merged = normalizePaymentSettings({
