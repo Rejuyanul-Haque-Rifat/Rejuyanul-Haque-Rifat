@@ -17,7 +17,7 @@ export interface SegmentedControlProps {
   className?: string;
   size?: 'xs' | 'sm' | 'md' | 'lg';
   scrollable?: boolean;
-  color?: 'primary' | 'emerald' | 'rose' | 'red' | 'blue' | 'indigo' | 'amber';
+  color?: 'primary' | 'sky' | 'emerald' | 'rose' | 'red' | 'blue' | 'indigo' | 'amber';
   fullWidth?: boolean;
 }
 
@@ -143,8 +143,9 @@ export const SegmentedControl: React.FC<SegmentedControlProps> = ({
   }[size];
 
   const activeTextColor = {
+    sky: 'text-sky-600 dark:text-sky-400',
     rose: 'text-rose-600 dark:text-rose-400',
-    primary: 'text-rose-600 dark:text-rose-400',
+    primary: 'text-blue-600 dark:text-blue-400',
     blue: 'text-blue-600 dark:text-blue-400',
     emerald: 'text-emerald-700 dark:text-emerald-400',
     red: 'text-red-600 dark:text-red-400',

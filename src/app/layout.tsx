@@ -1,6 +1,7 @@
 import { ReactNode } from 'react';
 import './globals.css';
 import Script from 'next/script';
+import { AlertProvider } from '../contexts/AlertContext';
 
 export const viewport = {
   themeColor: '#020617',
@@ -48,12 +49,15 @@ export const metadata = {
   },
 };
 
-import { AlertProvider } from '../contexts/AlertContext';
-
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
-    <html lang="bn" dir="ltr" className="dark scroll-smooth">
+    <html lang="bn" dir="ltr" className="dark scroll-smooth" suppressHydrationWarning>
       <head>
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `(function(){try{var p=window.location.pathname;if(p.indexOf('/payment')===0||p.indexOf('/admin')===0){var t=localStorage.getItem('payment_theme')||'light';var h=document.documentElement;if(t==='dark'){h.classList.add('dark');h.classList.remove('light');}else{h.classList.remove('dark');h.classList.add('light');}}}catch(e){}})();`
+          }}
+        />
         <meta name="google-site-verification" content="ISyCx1WlVgg780N2ixKIof2gfRdD5zyUWHZjkxeG7eM" />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
@@ -85,13 +89,12 @@ export default function RootLayout({ children }: { children: ReactNode }) {
       </head>
       <body className="bg-slate-50 dark:bg-[#00020a] text-slate-900 dark:text-slate-100 antialiased selection:bg-neon selection:text-white dark:selection:text-black font-sans overflow-x-hidden transition-colors duration-500">
         <AlertProvider>
-        {children}
-        <Script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js" strategy="beforeInteractive" />
-        <Script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js" strategy="beforeInteractive" />
-        <Script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js" strategy="beforeInteractive" />
-              </AlertProvider>
+          {children}
+          <Script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js" strategy="beforeInteractive" />
+          <Script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js" strategy="beforeInteractive" />
+          <Script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js" strategy="beforeInteractive" />
+        </AlertProvider>
       </body>
     </html>
   );
 }
-

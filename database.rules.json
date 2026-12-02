@@ -1,13 +1,24 @@
 {
   "rules": {
-    ".read": "now < 1735689600000",
-    ".write": "now < 1735689600000",
-    "payment_links": {
+    "payment_settings": {
       ".read": true,
-      ".write": "auth != null && auth.uid == 'JxJ2utUHsve05zs9Kjhmnb1lipl2'",
+      ".write": "auth != null && auth.uid === 'JxJ2utUHsve05zs9Kjhmnb1lipl2'"
+    },
+    "payment_links": {
+      ".read": "auth != null && auth.uid === 'JxJ2utUHsve05zs9Kjhmnb1lipl2'",
+      ".indexOn": ["createdAt", "expiresAt", "status"],
       "$paymentId": {
-        ".write": "newData.child('status').val() == 'pending_verification' || (auth != null && auth.uid == 'JxJ2utUHsve05zs9Kjhmnb1lipl2')"
+        ".read": true,
+        ".write": false
       }
+    },
+    "payment_link_secrets": {
+      ".read": false,
+      ".write": false
+    },
+    "payment_trx_index": {
+      ".read": false,
+      ".write": false
     }
   }
 }

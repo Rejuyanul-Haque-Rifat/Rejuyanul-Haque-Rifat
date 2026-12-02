@@ -8,7 +8,7 @@ interface SkeletonBaseProps {
 const SkeletonBase: React.FC<SkeletonBaseProps> = ({ className = "", style = {} }) => {
   return (
     <div 
-      className={`animate-pulse bg-gray-200  rounded-xl transition-colors duration-300 ${className}`}
+      className={`animate-pulse bg-gray-200 dark:bg-gray-700/70 rounded-xl transition-colors duration-300 ${className}`}
       style={style}
     />
   );
@@ -521,7 +521,7 @@ const SkeletonForm: React.FC = () => {
 
 const SkeletonPaymentCard: React.FC = () => {
   return (
-    <div className="bg-white  rounded-2xl sm:rounded-3xl p-4 sm:p-5 border border-gray-100  shadow-xs space-y-3">
+    <div className="bg-white dark:bg-[#1C1C1E] rounded-2xl sm:rounded-3xl p-4 sm:p-5 border border-gray-100 dark:border-white/[0.08] shadow-xs space-y-3">
       <div className="flex items-center justify-between">
         <SkeletonBase className="h-6 w-1/3 rounded-xl" />
         <SkeletonBase className="h-5 w-1/4 rounded-md" />
@@ -534,7 +534,7 @@ const SkeletonPaymentCard: React.FC = () => {
 
 const SkeletonPaymentChannel: React.FC<{ className?: string }> = ({ className = "" }) => {
   return (
-    <div className={`p-2 rounded-2xl border border-gray-100  bg-white  shadow-2xs flex flex-col items-center justify-center gap-1.5 ${className}`}>
+    <div className={`p-2 rounded-2xl border border-gray-100 dark:border-white/[0.08] bg-white dark:bg-[#1C1C1E] shadow-2xs flex flex-col items-center justify-center gap-1.5 ${className}`}>
       <SkeletonBase className="w-8 h-8 rounded-xl shrink-0" />
       <SkeletonBase className="h-3 w-12 rounded-md" />
     </div>
@@ -544,14 +544,14 @@ const SkeletonPaymentChannel: React.FC<{ className?: string }> = ({ className = 
 const SkeletonAdminPage: React.FC = () => {
   return (
     <div className="px-3 sm:px-4 lg:px-8 pt-4 pb-20 space-y-4 max-w-7xl mx-auto w-full">
-      <div className="flex items-center justify-between pb-3 border-b border-gray-100 ">
+      <div className="flex items-center justify-between pb-3 border-b border-gray-100 dark:border-white/[0.08]">
         <SkeletonBase className="h-8 w-44 rounded-xl" />
         <SkeletonBase className="h-8 w-24 rounded-xl" />
       </div>
       <SkeletonBase className="h-10 w-full sm:w-80 rounded-xl" />
       <div className="space-y-3 pt-1">
         {[1, 2, 3, 4].map((i) => (
-          <div key={i} className="p-4 rounded-2xl bg-white  border border-gray-100  shadow-xs flex items-center justify-between gap-3">
+          <div key={i} className="p-4 rounded-2xl bg-white dark:bg-[#1C1C1E] border border-gray-100 dark:border-white/[0.08] shadow-xs flex items-center justify-between gap-3">
             <div className="flex items-center gap-3 flex-1 min-w-0">
               <SkeletonBase className="w-10 h-10 rounded-xl shrink-0" />
               <div className="space-y-2 flex-1">

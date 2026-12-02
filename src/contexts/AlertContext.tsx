@@ -1,3 +1,5 @@
+"use client";
+
 import React, { createContext, useContext, useState, useCallback, ReactNode } from 'react';
 import Modal from '../components/ui/Modal';
 import Toast from '../components/ui/Toast';
