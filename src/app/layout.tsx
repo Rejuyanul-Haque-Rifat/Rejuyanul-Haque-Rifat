@@ -1,4 +1,5 @@
 import { ReactNode } from 'react';
+import type { Metadata } from 'next';
 import './globals.css';
 import Script from 'next/script';
 import { AlertProvider } from '../contexts/AlertContext';
@@ -7,9 +8,14 @@ export const viewport = {
   themeColor: '#020617',
 };
 
-export const metadata = {
-  title: 'Rejuyanul Haque Rifat | Full-Stack Developer & IoT Innovator',
-  description: 'Portfolio of Rejuyanul Haque Rifat, a Full-Stack Developer and IoT Innovator based in Bogura, Bangladesh, specializing in Embedded Systems, PWA, and Smart Automation.',
+export const metadata: Metadata = {
+  metadataBase: new URL('https://www.rejuyanul-haque-rifat.bro.bd'),
+  title: {
+    default: 'Rejuyanul Haque Rifat | Electrical, Robotics & Tech Innovator',
+    template: '%s | Rejuyanul Haque Rifat',
+  },
+  description:
+    'Electrical, Electronics, Robotics, Mechatronics ও IoT থেকে শুরু করে ইনোভেশন, মডার্ন টেক, ওয়েব টুলস, অ্যাপ, ওয়েবসাইট ও ১০,০০০+ সক্রিয় ইউজার বেস পরিচালনা—Rejuyanul Haque Rifat-এর অফিশিয়াল পোর্টফোলিও।',
   icons: {
     icon: [
       { url: '/icon-48.png', sizes: '48x48', type: 'image/png' },
@@ -20,22 +26,25 @@ export const metadata = {
       { url: '/apple-icon.png', sizes: '180x180', type: 'image/png' },
     ],
   },
-  keywords: 'Rejuyanul Haque Rifat, Web Developer Bogura, Full-Stack Developer Bangladesh, IoT Innovator, Embedded Systems, Robotics, PWA, Portfolio',
+  keywords:
+    'Rejuyanul Haque Rifat, Electrical Engineer Bogura, Electronics Robotics Bangladesh, Mechatronics IoT Innovator, RoboForce Innovation Hub, BPI Blood Finder, Portfolio',
   authors: [{ name: 'Rejuyanul Haque Rifat' }],
   manifest: '/site.webmanifest',
   alternates: {
-    canonical: 'https://www.rejuyanul-haque-rifat.bro.bd/',
+    canonical: '/',
   },
   openGraph: {
-    title: 'Rejuyanul Haque Rifat | Full-Stack Developer & IoT Innovator',
-    description: 'Portfolio of Rejuyanul Haque Rifat, a Full-Stack Developer and IoT Innovator based in Bogura, Bangladesh, specializing in Embedded Systems, PWA, and Smart Automation.',
-    url: 'https://www.rejuyanul-haque-rifat.bro.bd/',
+    title: 'Rejuyanul Haque Rifat | Electrical, Robotics & Tech Innovator',
+    description:
+      'Electrical, Electronics, Robotics, Mechatronics ও IoT থেকে মডার্ন টেক সিস্টেম নির্মাণ ও ১০,০০০+ সক্রিয় ইউজার বেস পরিচালনা।',
+    url: '/',
     siteName: 'Rejuyanul Haque Rifat Portfolio',
     images: [
       {
-        url: 'https://www.rejuyanul-haque-rifat.bro.bd/rifat.jpg',
+        url: '/og-cover.png',
         width: 1200,
         height: 630,
+        alt: 'Rejuyanul Haque Rifat — Electrical, Robotics & Tech Portfolio',
       },
     ],
     locale: 'bn_BD',
@@ -43,9 +52,10 @@ export const metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Rejuyanul Haque Rifat | Full-Stack Developer & IoT Innovator',
-    description: 'Portfolio of Rejuyanul Haque Rifat, a Full-Stack Developer and IoT Innovator based in Bogura, Bangladesh, specializing in Embedded Systems, PWA, and Smart Automation.',
-    images: ['https://www.rejuyanul-haque-rifat.bro.bd/rifat.jpg'],
+    title: 'Rejuyanul Haque Rifat | Electrical, Robotics & Tech Innovator',
+    description:
+      'Electrical, Electronics, Robotics, Mechatronics ও IoT থেকে মডার্ন টেক সিস্টেম নির্মাণ ও ১০,০০০+ সক্রিয় ইউজার বেস পরিচালনা।',
+    images: ['/og-cover.png'],
   },
 };
 
@@ -70,8 +80,8 @@ export default function RootLayout({ children }: { children: ReactNode }) {
               "@type": "Person",
               "name": "Rejuyanul Haque Rifat",
               "url": "https://www.rejuyanul-haque-rifat.bro.bd/",
-              "image": "https://www.rejuyanul-haque-rifat.bro.bd/rifat.jpg",
-              "jobTitle": "Full-Stack Developer & IoT Innovator",
+              "image": "https://www.rejuyanul-haque-rifat.bro.bd/og-cover.png",
+              "jobTitle": "Electrical Engineer, Robotics & Tech Innovator",
               "address": {
                 "@type": "PostalAddress",
                 "addressLocality": "Bogura",
