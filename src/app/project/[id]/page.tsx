@@ -2,6 +2,7 @@ import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
 import { PORTFOLIO_CONFIG } from '../../../data/portfolioData';
 import ProjectDetailView from '../../../components/portfolio/ProjectDetailView';
+import { buildProjectSchemaGraph } from '../../../lib/seoSchema';
 
 export function generateStaticParams() {
   return PORTFOLIO_CONFIG.projects.map(project => ({
@@ -19,6 +20,10 @@ export async function generateMetadata({
   if (!project) {
     return {
       title: 'Project Not Found',
+      robots: {
+        index: false,
+        follow: false,
+      },
     };
   }
 
@@ -29,6 +34,23 @@ export async function generateMetadata({
   return {
     title: fullTitle,
     description: project.purpose,
+    keywords: [
+      project.name,
+      project.categoryLabel,
+      ...project.capabilities,
+      'Rejuyanul Haque Rifat',
+    ],
+    authors: [{ name: 'Rejuyanul Haque Rifat', url: '/' }],
+    robots: {
+      index: true,
+      follow: true,
+      googleBot: {
+        index: true,
+        follow: true,
+        'max-image-preview': 'large',
+        'max-snippet': -1,
+      },
+    },
     alternates: {
       canonical: `/project/${project.id}`,
     },
@@ -74,14 +96,23 @@ export default async function ProjectDetailPage({
   const project = projects[currentIndex];
   const prevProject = projects[(currentIndex - 1 + projects.length) % projects.length];
   const nextProject = projects[(currentIndex + 1) % projects.length];
+  const schemaGraph = buildProjectSchemaGraph(project);
 
   return (
-    <ProjectDetailView
-      project={project}
-      prevProject={prevProject}
-      nextProject={nextProject}
-      projectIndex={currentIndex + 1}
-      totalProjects={projects.length}
-    />
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(schemaGraph),
+        }}
+      />
+      <ProjectDetailView
+        project={project}
+        prevProject={prevProject}
+        nextProject={nextProject}
+        projectIndex={currentIndex + 1}
+        totalProjects={projects.length}
+      />
+    </>
   );
 }

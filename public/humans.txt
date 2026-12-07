@@ -1,0 +1,13 @@
+/* AUTHOR & BUILDER */
+Name: Rejuyanul Haque Rifat
+Role: Electrical Engineer, Electronics & Robotics Builder, Mechatronics & IoT Innovator
+Organization: Founder @ RoboForce Innovation Hub
+Location: Bogura, Bangladesh
+Email: mdrifat7464@gmail.com
+Website: https://www.rejuyanul-haque-rifat.bro.bd/
+GitHub: https://github.com/rejuyanul-haque-rifat
+
+/* PROFILE */
+Languages: Bengali (bn), English (en)
+Focus: Real-world Humanitarian Systems, Civic Platforms, Industrial Electrical Systems, Robotics & Smart Automation
+Scale: 10,000+ Active User Base

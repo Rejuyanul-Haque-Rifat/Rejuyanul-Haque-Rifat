@@ -16,6 +16,21 @@ export const metadata: Metadata = {
   },
   description:
     'Electrical, Electronics, Robotics, Mechatronics ও IoT থেকে শুরু করে ইনোভেশন, মডার্ন টেক, ওয়েব টুলস, অ্যাপ, ওয়েবসাইট ও ১০,০০০+ সক্রিয় ইউজার বেস পরিচালনা—Rejuyanul Haque Rifat-এর অফিশিয়াল পোর্টফোলিও।',
+  applicationName: 'Rejuyanul Haque Rifat Portfolio',
+  creator: 'Rejuyanul Haque Rifat',
+  publisher: 'Rejuyanul Haque Rifat',
+  category: 'Engineering & Technology',
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      'max-video-preview': -1,
+      'max-image-preview': 'large',
+      'max-snippet': -1,
+    },
+  },
   icons: {
     icon: [
       { url: '/icon-48.png', sizes: '48x48', type: 'image/png' },
@@ -26,9 +41,17 @@ export const metadata: Metadata = {
       { url: '/apple-icon.png', sizes: '180x180', type: 'image/png' },
     ],
   },
-  keywords:
-    'Rejuyanul Haque Rifat, Electrical Engineer Bogura, Electronics Robotics Bangladesh, Mechatronics IoT Innovator, RoboForce Innovation Hub, BPI Blood Finder, Portfolio',
-  authors: [{ name: 'Rejuyanul Haque Rifat' }],
+  keywords: [
+    'Rejuyanul Haque Rifat',
+    'রেজওয়ানুল হক রিফাত',
+    'Electrical Engineer Bogura',
+    'Electronics & Robotics Innovator',
+    'Mechatronics & IoT Bangladesh',
+    'RoboForce Innovation Hub',
+    'BPI RCY Blood Finder',
+    'Bogura Polytechnic Institute Portfolio',
+  ],
+  authors: [{ name: 'Rejuyanul Haque Rifat', url: 'https://www.rejuyanul-haque-rifat.bro.bd/' }],
   manifest: '/site.webmanifest',
   alternates: {
     canonical: '/',
@@ -69,32 +92,11 @@ export default function RootLayout({ children }: { children: ReactNode }) {
           }}
         />
         <meta name="google-site-verification" content="ISyCx1WlVgg780N2ixKIof2gfRdD5zyUWHZjkxeG7eM" />
+        <link rel="alternate" type="text/plain" href="/llms.txt" title="LLMs Context" />
+        <link rel="author" href="/humans.txt" />
         <link rel="preload" as="font" type="font/woff2" href="/fonts/anek-bangla-latin-800.woff2" crossOrigin="anonymous" />
         <link rel="preload" as="font" type="font/woff2" href="/fonts/anek-bangla-bengali-800.woff2" crossOrigin="anonymous" />
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
-              "@context": "https://schema.org",
-              "@type": "Person",
-              "name": "Rejuyanul Haque Rifat",
-              "url": "https://www.rejuyanul-haque-rifat.bro.bd/",
-              "image": "https://www.rejuyanul-haque-rifat.bro.bd/og-cover.png",
-              "jobTitle": "Electrical Engineer, Robotics & Tech Innovator",
-              "address": {
-                "@type": "PostalAddress",
-                "addressLocality": "Bogura",
-                "addressCountry": "Bangladesh"
-              },
-              "alumniOf": "Bogura Polytechnic Institute",
-              "sameAs": [
-                "https://github.com/rejuyanul-haque-rifat",
-                "https://facebook.com/rejuyanul.haque.rifat.r"
-              ]
-            })
-          }}
-        />
       </head>
       <body className="bg-slate-50 dark:bg-[#00020a] text-slate-900 dark:text-slate-100 antialiased selection:bg-neon selection:text-white dark:selection:text-black font-sans overflow-x-hidden transition-colors duration-500">
         <AlertProvider>

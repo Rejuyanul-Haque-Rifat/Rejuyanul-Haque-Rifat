@@ -1,0 +1,453 @@
+# Rejuyanul Haque Rifat — Complete Engineering & Portfolio Dossier
+
+Canonical URL: https://www.rejuyanul-haque-rifat.bro.bd/
+Primary Languages: Bengali (bn), English (en)
+
+## Executive Summary
+Rejuyanul Haque Rifat is an Electrical Engineering student at Bogura Government Polytechnic Institute (Session 23-24) and the Founder & Executive Director of RoboForce Innovation Hub. Without formal institutional coaching outside his diploma, he self-taught multidisciplinary engineering combining Electrical Engineering, Electronics, Robotics, Mechatronics, IoT, Innovation, Modern Tech, Web Tools, Apps, Websites, and MERN & Modern Tech Stack. Together, his humanitarian, civic, academic, and smart automation initiatives serve more than 10,000+ active users.
+
+## Detailed Skills & Proficiency Matrix
+### ইলেকট্রিক্যাল ইঞ্জিনিয়ারিং (৯৫% • ফিল্ড ও ইন্ডাস্ট্রিয়াল দক্ষতা)
+পাওয়ার সিস্টেম প্ল্যানিং, ওয়্যারিং, ইন্সটলেশন, লোড ক্যালকুলেশন, এনার্জি মিটারিং, টেস্টিং ও প্রোটেকশন সিস্টেমে হাতে-কলমে কাজের অভিজ্ঞতা।
+Capabilities: Power System Planning, Wiring & Installation, Load & Energy Audit, Testing & Maintenance, Industrial Control, Protection & Safety
+
+### ইলেকট্রনিক্স ও পাওয়ার কন্ট্রোল (৯২% • সার্কিট ডিজাইন ও ট্রাবলশুটিং)
+পাওয়ার সুইচিং ডিভাইস, অ্যানালগ-ডিজিটাল সার্কিট, পিসিবি ডিজাইন, সেন্সর ইন্টারফেসিং ও অ্যামপ্লিফায়ার নিয়ে বাস্তব প্রজেক্ট নির্মাণ।
+Capabilities: MOSFET & IGBT, TRIAC & SCR Control, PCB Design & Soldering, Signal & Amplifier, Sensor Interfacing, Microprocessor Logic
+
+### রোবোটিক্স, মেকাট্রনিক্স ও আইওটি (৯১% • হার্ডওয়্যার ও অটোমেশন)
+রোবট চ্যাসিস, মেকাট্রনিক অ্যাকচুয়েশন, রিয়েল-টাইম টেলিমেট্রি, স্মার্ট সেচ ও ট্রাফিক কন্ট্রোল এবং ইন্ডাস্ট্রিয়াল ফ্যাব্রিকেশন।
+Capabilities: Robotics & Mechatronics, IoT & Telemetry, Smart Automation, PLC Fundamentals, Welding & Fabrication, Motor & Relay Drive
+
+### ইনোভেশন ও মডার্ন টেক সিস্টেম (৯৩% • স্কেলেবল প্রোডাক্ট ডিজাইন)
+বাস্তব সমস্যার জন্য মডার্ন টেক সল্যুশন, নাগরিক ও মানবিক প্ল্যাটফর্ম এবং ১০,০০০+ সক্রিয় ইউজার বেস পরিচালনার অভিজ্ঞতা।
+Capabilities: Innovation Engineering, 10K+ User Operations, System Architecture, Offline Reliability, Hardware-Software Sync, Problem Solving
+
+### ওয়েব টুলস, অ্যাপ ও ওয়েবসাইট (৯২% • মডার্ন ওয়েব ও মোবাইল অভিজ্ঞতা)
+দ্রুতগতির ওয়েবসাইট, ইন্টারেক্টিভ ওয়েব টুলস, মোবাইল-ফার্স্ট অ্যাপ অভিজ্ঞতা, ড্যাশবোর্ড এবং ইউজার-সেন্ট্রিক ইন্টারফেস নির্মাণ।
+Capabilities: Web Tools & Portals, App Experience, Modern Websites, Mobile-First UI/UX, Live Dashboards, Management Systems
+
+### MERN, মডার্ন টেক স্ট্যাক ও মিডিয়া (৮৮% • ফুল-সাইকেল টেক ও ক্রিয়েটিভ)
+MERN ও মডার্ন টেক স্ট্যাকের মাধ্যমে স্কেলেবল অ্যাপ্লিকেশন তৈরি এবং ভিজ্যুয়াল মকআপ, গ্রাফিক্স ও ভিডিও এডিটিং।
+Capabilities: MERN Stack, Modern Tech Stack, Product Mockups, Motion & Video Editing, Workshop Prototyping
+
+## Frequently Asked Questions (AEO Knowledge)
+### Who is Rejuyanul Haque Rifat?
+Rejuyanul Haque Rifat is a Bangladeshi Electrical Engineering student at Bogura Polytechnic Institute, builder of real-world humanitarian, civic, robotics, IoT, and digital systems, and Founder & Executive Director of RoboForce Innovation Hub managing 10,000+ active users.
+
+### What areas of engineering and technology does Rifat work in?
+His work spans Electrical Engineering (power systems, wiring, load & energy audit, protection), Electronics & Power Control (PCB design, MOSFET/IGBT/TRIAC switching, sensors), Robotics & Mechatronics (custom welded chassis, rescue robots, actuation), IoT & Smart Automation, and modern web tools, mobile-first apps, websites, and MERN & Modern Tech Stack products.
+
+### What is BPI RCY Blood Finder?
+BPI RCY Blood Finder is a civic and humanitarian digital blood donor search platform created by Rejuyanul Haque Rifat in collaboration with Bogura Government Polytechnic Institute Red Crescent Youth (operated by Blood Finder Response Team - BFRT and Field Operation Team - FoT). It was officially inaugurated by the Principal of Bogura Polytechnic Institute and packaged for Google Play Store.
+
+### What is RoboForce Innovation Hub?
+RoboForce Innovation Hub is an electronics, robotics, and R&D community founded and led by Rejuyanul Haque Rifat with two active chapters in Bogura and Joypurhat, uniting 120+ student members across 45+ projects, 25+ hands-on workshops, and 15+ awards.
+
+## Complete Project Case Studies
+### 1. BPI RCY BLOOD FINDER
+- URL: https://www.rejuyanul-haque-rifat.bro.bd/project/bpi-blood-finder
+- Subtitle: জরুরি রক্তদাতা সন্ধান ও মানবিক সেবা প্ল্যাটফর্ম
+- Category: Civic & Humanitarian
+- Tagline: A Digital Initiative to Connect Blood Donors with People in Need.
+- Live Link: https://bpi-blood-finder.web.app
+- Overview: BPI RCY BLOOD FINDER একটি ডিজিটাল রক্তদাতা অনুসন্ধান ও ব্যবস্থাপনা প্ল্যাটফর্ম, যা বগুড়া সরকারি পলিটেকনিক ইন্সটিটিউট এবং আশপাশের এলাকার জরুরি রক্তের প্রয়োজন মেটাতে তৈরি করা হয়েছে। এই প্ল্যাটফর্মের মূল লক্ষ্য হলো জরুরি মুহূর্তে রক্তদাতা খুঁজতে প্রয়োজনীয় সময় ও ভোগান্তি কমিয়ে রোগীর পরিবারকে নির্ভরযোগ্য রক্তদাতার সঙ্গে সরাসরি যোগাযোগের সুযোগ করে দেওয়া।
+- Primary Purpose: রক্তের প্রয়োজন হলে পরিচিত মানুষ, বিভিন্ন গ্রুপ কিংবা সামাজিক যোগাযোগমাধ্যমে দীর্ঘ সময় ধরে রক্তদাতা খোঁজার পরিবর্তে একটি কেন্দ্রীয় ডিজিটাল প্ল্যাটফর্ম থেকে সহজেই প্রয়োজনীয় রক্তদাতা খুঁজে পাওয়া।
+- Key Features:
+  * Smart Donor Search: রক্তের গ্রুপ ও এলাকা অনুযায়ী দ্রুত রক্তদাতা অনুসন্ধান।
+  * Donor Information: রক্তদাতার নাম, রক্তের গ্রুপ, যোগাযোগের নম্বর, ঠিকানা, রক্তদানের সর্বশেষ তারিখ ও প্রাপ্যতার তথ্য।
+  * Direct Communication: সরাসরি কল ও WhatsApp-এর মাধ্যমে রক্তদাতার সঙ্গে তাৎক্ষণিক যোগাযোগ।
+  * Donor Registration: নতুন রক্তদাতাদের জন্য সহজ ডিজিটাল নিবন্ধন ব্যবস্থা।
+  * Verified Donor Badge: যাচাইকৃত রক্তদাতাদের আলাদাভাবে চিহ্নিত করার ব্যবস্থা।
+  * Donor Availability: রক্তদাতার বর্তমান রক্তদানের প্রাপ্যতা ব্যবস্থাপনা।
+  * Digital Donor Card: রক্তদাতাদের জন্য ডিজিটাল পরিচিতি কার্ড।
+  * Report & Monitoring: রিপোর্টিং ব্যবস্থা এবং অ্যাডমিন মনিটরিং।
+  * Data Export: প্রয়োজন অনুযায়ী রক্তদাতার তথ্য ও রিপোর্ট এক্সপোর্ট।
+  * Offline Support: ইন্টারনেট সংযোগ না থাকলেও পূর্বে সংরক্ষিত তথ্য ব্যবহারের সুবিধা।
+  * Free & Ad-Free: সম্পূর্ণ বিনামূল্যে এবং বিজ্ঞাপনমুক্ত ব্যবহার।
+- Vision & Philosophy: একজন সংকটাপন্ন রোগীর জন্য প্রতিটি মুহূর্ত গুরুত্বপূর্ণ। অথচ জরুরি সময়ে রক্তদাতা খুঁজতে গিয়ে অনেক পরিবারকে বিভিন্ন গ্রুপ, পোস্ট ও পরিচিত মানুষের দ্বারে দ্বারে ঘুরতে হয়। এই বাস্তবতা থেকেই এমন একটি প্ল্যাটফর্ম তৈরির পরিকল্পনা করা হয়, যেখানে রক্তদাতার তথ্য থাকবে একটি নির্দিষ্ট ডিজিটাল ব্যবস্থার অধীনে এবং প্রয়োজনের মুহূর্তে সহজেই তাদের সঙ্গে যোগাযোগ করা যাবে। আমাদের বিশ্বাস, প্রযুক্তি শুধু দৈনন্দিন জীবন সহজ করার জন্য নয়, মানুষের জীবন বাঁচানোর কাজেও গুরুত্বপূর্ণ ভূমিকা রাখতে পারে।
+- Operations & Organization:
+  * Founder & Developer: Rejuyanul Haque Rifat
+  * Powered by: Bogura Government Polytechnic Institute - Red Crescent Youth, Bogura.
+  * Operations: Blood Finder Response Team (BFRT)
+  * Humanitarian Support: Field Operation Team (FoT)
+  * Platform Management: Donor Information Management, Verification & Monitoring
+- Milestones:
+  * বগুড়া সরকারি পলিটেকনিক ইন্সটিটিউটের অধ্যক্ষ কর্তৃক আনুষ্ঠানিক উদ্বোধন।
+  * BPI যুব রেড ক্রিসেন্টের মানবিক সেবা কার্যক্রমের সঙ্গে ডিজিটাল প্রযুক্তির সমন্বয়।
+  * রক্তদাতা অনুসন্ধান ও যোগাযোগের জন্য একটি কেন্দ্রীয় প্ল্যাটফর্ম তৈরি।
+  * Google Play Store-এর জন্য Android অ্যাপ প্যাকেজিং ও প্রকাশ।
+  * রক্তদাতা ব্যবস্থাপনা, যাচাইকরণ এবং জরুরি সেবা কার্যক্রমকে আরও সংগঠিত করার উদ্যোগ।
+- Contributions & Responsibilities:
+  * Project Concept & Planning
+  * UI/UX Design & Development
+  * Full-Stack Application Development
+  * Donor Database Management System
+  * Donor Search & Communication System
+  * Android App Packaging & Deployment
+  * Humanitarian Workflow Design
+  * BFRT-এর কার্যক্রমের সঙ্গে ডিজিটাল প্ল্যাটফর্মের সমন্বয়।
+- Core Philosophy: "A New Initiative. A Commitment to Save Lives." — প্রযুক্তির মাধ্যমে রক্তদাতা ও রক্তের প্রয়োজন এমন মানুষের মধ্যে দূরত্ব কমিয়ে আনা এবং একটি সংগঠিত, সহজলভ্য ও মানবিক রক্তদাতা নেটওয়ার্ক গড়ে তোলাই BPI RCY BLOOD FINDER-এর মূল লক্ষ্য।
+### 2. HELLO KHETLAL
+- URL: https://www.rejuyanul-haque-rifat.bro.bd/project/hello-khetlal
+- Subtitle: ক্ষেতলাল উপজেলার সমন্বিত নাগরিক ও জরুরি সেবা ডিরেক্টরি
+- Category: Civic Directory
+- Tagline: এক ক্লিকে জরুরি সেবা ও নাগরিক তথ্য—সবাই হাতের নাগালে।
+- Live Link: https://hello-khetlal.web.app
+- Overview: HELLO KHETLAL ক্ষেতলাল উপজেলার সাধারণ নাগরিকদের জন্য তৈরি একটি সমন্বিত ডিজিটাল নাগরিক তথ্য ও জরুরি সহায়তা প্ল্যাটফর্ম। জরুরি মুহূর্তে প্রয়োজনীয় হেল্পলাইন, স্বাস্থ্যসেবা, রক্তদাতা, পরিবহন ও স্থানীয় তথ্য যেন একজন সাধারণ মানুষ লগইন বা জটিল ধাপ ছাড়াই খুঁজে পায়—সেই লক্ষ্যেই এটি নির্মিত।
+- Primary Purpose: ক্ষেতলাল উপজেলার রক্তদাতা, থানা পুলিশ, ফায়ার সার্ভিস, অ্যাম্বুলেন্স, পল্লী বিদ্যুৎ, হাসপাতাল, নিখোঁজ ব্যক্তি অ্যালার্ট (Mun Alert), যাতায়াত ও সরকারি সেবাকে এক ঠিকানায় সংযুক্ত করা।
+- Key Features:
+  * Zero-Friction Access: লগইন বা অ্যাকাউন্ট খোলার ঝামেলা ছাড়াই সরাসরি প্রয়োজনীয় জরুরি নম্বর ও তথ্য দেখার সুবিধা।
+  * Emergency Helpline Hub: থানা পুলিশ, ফায়ার সার্ভিস, অ্যাম্বুলেন্স, হাসপাতাল ও পল্লী বিদ্যুতের তাৎক্ষণিক কল সুবিধা।
+  * Mun Alert (নিখোঁজ সতর্কতা): জরুরি পরিস্থিতিতে হারিয়ে যাওয়া ব্যক্তি সংক্রান্ত সতর্কবার্তা দ্রুত সবার কাছে পৌঁছে দেওয়ার ব্যবস্থা।
+  * Donor, Volunteer & Foundation Cards: উপজেলার রক্তদাতা, স্বেচ্ছাসেবক ও স্থানীয় সামাজিক ফাউন্ডেশনগুলোর তথ্যবদ্ধ ডিজিটাল কার্ড।
+  * Local News & Transit Schedule: স্থানীয় সংবাদ, যাতায়াতের সময়সূচি এবং প্রয়োজনীয় নাগরিক দিকনির্দেশনা।
+  * AI Support Assistant & Offline Cache: সহজ তথ্য অনুসন্ধানের জন্য অ্যাসিস্ট্যান্ট ও ইন্টারনেট না থাকলেও পূর্বের তথ্য দেখার সুবিধা।
+- Vision & Philosophy: মফস্বল বা উপজেলা পর্যায়ে জরুরি সেবা সম্পর্কিত সঠিক নম্বর ও তথ্যগুলো বেশিরভাগ সময় ছড়িয়ে-ছিটিয়ে থাকে। বিপদের সময় মানুষ কাকে ফোন করবে তা বুঝে উঠতে অনেক সময় নষ্ট হয়। তাই এমন একটি সহজবোধ্য কাঠামো তৈরি করা হয়েছে যেখানে বয়স বা প্রযুক্তিগত দক্ষতা নির্বিশেষে সবাই কয়েক ট্যাপেই দরকারি সহায়তা পেতে পারে।
+- Operations & Organization:
+  * Founder & System Architect: Rejuyanul Haque Rifat
+  * Coverage Area: ক্ষেতলাল উপজেলা ও পার্শ্ববর্তী এলাকা, জয়পুরহাট
+  * Directory Verification: স্থানীয় স্বেচ্ছাসেবক ও কমিউনিটি তথ্য সমন্বয়
+  * Control Center: নিউজ, সার্ভিস প্যাকেজ ও ভিজিটর মনিটরিং ব্যবস্থাপনা
+- Milestones:
+  * উপজেলার সকল জরুরি ও নাগরিক সেবা এক ডিজিটাল ডিরেক্টরিতে একত্রীকরণ।
+  * স্থানীয় স্বেচ্ছাসেবক, ডোনার ও সামাজিক সংগঠনগুলোর ডিজিটাল সংযোগ স্থাপন।
+  * হাজারো স্থানীয় নাগরিকের নিয়মিত ব্যবহার ও দ্রুত যোগাযোগ নিশ্চিতকরণ।
+- Contributions & Responsibilities:
+  * Civic Service Architecture & Research
+  * Mobile-First Directory UI/UX Design
+  * Zero-Login Citizen Experience Design
+  * Local Helpline & Foundation Data Organization
+  * Admin Monitoring & Content Management Flow
+  * Offline Readiness & Lightweight Experience
+- Core Philosophy: "Technology Must Serve the Nearest Community First." — তথ্য সহজলভ্য হলে মানুষের বিপদ অনেকটা কমে—এই বিশ্বাস থেকেই ক্ষেতলালের প্রতিটি মানুষের হাতের নাগালে প্রয়োজনীয় নাগরিক সেবা পৌঁছে দেওয়ার নিরন্তর প্রচেষ্টা।
+### 3. ROBOFORCE INNOVATION HUB
+- URL: https://www.rejuyanul-haque-rifat.bro.bd/project/roboforce-hub
+- Subtitle: বগুড়া ও জয়পুরহাটে রোবোটিক্স, ইলেকট্রনিক্স ও আরঅ্যান্ডডি হাব
+- Category: Robotics & R&D Hub
+- Tagline: Building Builders Who Engineer Tomorrow.
+- Live Link: https://roboforce-innovation-hub.web.app
+- Overview: ROBOFORCE INNOVATION HUB হলো বগুড়া ও জয়পুরহাটভিত্তিক একটি সক্রিয় রোবোটিক্স, ইলেকট্রনিক্স ও প্রকৌশল গবেষণা কমিউনিটি প্ল্যাটফর্ম। শিক্ষার্থীদের কেবল বইয়ের তত্ত্বে সীমাবদ্ধ না রেখে হাতে-কলমে সার্কিট ডিজাইন, রোবোটিক্স, মেকাট্রনিক্স এবং বাস্তব সমস্যা সমাধানের প্রজেক্ট নির্মাণে যুক্ত করাই এই হাবের কাজ।
+- Primary Purpose: শিক্ষার্থীদের তাত্ত্বিক গণ্ডির বাইরে রোবোটিক্স, ইলেকট্রনিক্স, অটোমেশন ও বাস্তবমুখী প্রকৌশল প্রজেক্ট নিয়ে হাতে-কলমে গবেষণা, কর্মশালা এবং টিমভিত্তিক উদ্ভাবন পরিচালনার প্ল্যাটফর্ম।
+- Key Features:
+  * Multi-Branch Hub Structure: বগুড়া ও জয়পুরহাট—দুটি সক্রিয় শাখার সদস্য, প্রকল্প ও গবেষণা কার্যক্রমের সমন্বিত ব্যবস্থাপনা।
+  * Verified Member Profiles: প্রতিটি সদস্যের ডিজিটাল প্রোফাইল, দক্ষতার ক্ষেত্র, অর্জিত অভিজ্ঞতা ও অবদানের রেকর্ড।
+  * R&D Project Showcase: সম্পন্ন হওয়া ৪৫+ হার্ডওয়্যার, অটোমেশন ও রোবোটিক্স প্রজেক্টের তথ্য ও প্রদর্শনী।
+  * Workshops & Training Logs: ২৫+ হাতে-কলমে কর্মশালা ও প্রশিক্ষণ সেশনের সময়সূচি ও অংশগ্রহণ ব্যবস্থাপনা।
+  * Competition & Team Coordination: জাতীয় ও আঞ্চলিক রোবোটিক্স প্রতিযোগিতার জন্য টিম গঠন, প্রস্তুতি ও মেন্টরিং।
+- Vision & Philosophy: অনেক মেধাবী শিক্ষার্থীই পর্যাপ্ত নির্দেশনা ও ওয়ার্কশপ পরিবেশের অভাবে প্র্যাকটিক্যাল ইঞ্জিনিয়ারিং শুরু করতে পারে না। সেই শূন্যস্থান পূরণের লক্ষ্যেই RoboForce গড়ে তোলা। এখানে সিনিয়র-জুনিয়র একসঙ্গে কাজ করে সার্কিট বানায়, ফ্যাব্রিকেশন শেখে এবং দলীয়ভাবে বাস্তব প্রজেক্ট তৈরি করে।
+- Operations & Organization:
+  * Founder & Executive Director: Rejuyanul Haque Rifat
+  * Active Chapters: Bogura & Joypurhat Innovation Hubs
+  * Community Strength: ১২০+ সক্রিয় সদস্য ও শিক্ষার্থী গবেষক
+  * Focus Domains: Electrical, Electronics, Robotics, Mechatronics & IoT
+- Milestones:
+  * বগুড়া ও জয়পুরহাটে ২টি স্বতন্ত্র ও সক্রিয় ইনোভেশন হাব প্রতিষ্ঠা।
+  * ১২০+ শিক্ষার্থী ও নবীন প্রকৌশলীর সমন্বয়ে কার্যকর টিম গঠন।
+  * ৪৫+ বাস্তব প্রজেক্ট সম্পন্ন এবং ২৫+ হাতে-কলমে কর্মশালা আয়োজন।
+  * বিভিন্ন বিজ্ঞান ও প্রযুক্তি প্রতিযোগিতায় ১৫+ পুরস্কার ও স্বীকৃতি অর্জন।
+- Contributions & Responsibilities:
+  * Founder & Organizational Leadership
+  * Technical Curriculum & Workshop Design
+  * Hardware Prototyping & Lab Mentoring
+  * Member Profile & Project Portal Creation
+  * Competition Team Coordination
+  * Cross-Campus Engineering Collaboration
+- Core Philosophy: "Learn by Building, Lead by Solving." — হাতে-কলমে কাজের মধ্য দিয়েই প্রকৃত প্রকৌশলী গড়ে ওঠে—RoboForce সেই সম্মিলিত উদ্ভাবন ও শেখার মুক্ত ক্ষেত্র।
+### 4. BGPI HUB
+- URL: https://www.rejuyanul-haque-rifat.bro.bd/project/bgpi-hub
+- Subtitle: পলিটেকনিক শিক্ষার্থীদের ক্লাস রুটিন, টপ শিট ও রেজাল্ট পোর্টাল
+- Category: Academic Portal
+- Tagline: One-Click Academic Routine, Cover Sheets & Results for Students.
+- Live Link: https://bgpi-hub.web.app
+- Overview: BGPI HUB হলো বগুড়া পলিটেকনিক ইনস্টিটিউটের শিক্ষার্থীদের নিত্যদিনের একাডেমিক সহায়তার জন্য নির্মিত একটি অল-ইন-ওয়ান স্টুডেন্ট ইউটিলিটি ও পোর্টাল। ক্লাস রুটিন খোঁজা, প্র্যাকটিক্যাল বা অ্যাসাইনমেন্টের প্রিন্ট-রেডি টপ শিট তৈরি এবং দ্রুত পরীক্ষার ফলাফল ও সেমিস্টার তথ্য দেখার কাজটি এটি মুহূর্তেই সম্পন্ন করে।
+- Primary Purpose: বগুড়া পলিটেকনিক ইনস্টিটিউটের ডিপার্টমেন্ট ও শিফটভিত্তিক ক্লাস রুটিন, অ্যাসাইনমেন্ট ও প্র্যাকটিক্যাল টপ শিট কাভার তৈরি এবং বোর্ড রেজাল্ট অনুসন্ধান।
+- Key Features:
+  * Smart Class Routine Finder: ডিপার্টমেন্ট, সেমিস্টার, শিফট ও গ্রুপ অনুযায়ী প্রতিদিনের ক্লাস রুটিন ও পরবর্তী ক্লাসের তথ্য।
+  * Auto Cover & Top Sheet Generator: অ্যাসাইনমেন্ট, জব শিট ও ল্যাব রিপোর্টের জন্য প্রিন্ট-রেডি প্রাতিষ্ঠানিক কাভার পেজ তৈরি।
+  * Group & Board Result Search: শিক্ষার্থীদের বোর্ড পরীক্ষা ও গ্রুপ ফলাফল দ্রুত অনুসন্ধানের সুবিধা।
+  * Captain & Vice-Captain Directory: সেমিস্টারভিত্তিক শ্রেণি প্রতিনিধি ও জরুরি যোগাযোগের তথ্য।
+  * Offline Academic Ready: একবার লোড করা রুটিন ও টুলস ইন্টারনেট ছাড়াই ক্যাম্পাসে ব্যবহারের সুবিধা।
+- Vision & Philosophy: পলিটেকনিক শিক্ষার্থীদের প্রতিদিন ল্যাব, থিওরি ও জব-শিটের কাভার পেজ তৈরি করতে অহেতুক কম্পিউটার দোকানে দৌড়াতে হয় কিংবা ছবির রুটিন খুঁজতে হয়। এই নিত্যদিনের সময় বাঁচাতেই একটি দ্রুত, পরিচ্ছন্ন ও সম্পূর্ণ মোবাইল-বান্ধব একাডেমিক সঙ্গী তৈরি করা হয়।
+- Operations & Organization:
+  * Founder & Developer: Rejuyanul Haque Rifat
+  * Target Campus: বগুড়া পলিটেকনিক ইনস্টিটিউট (সকল টেকনোলজি)
+- Milestones:
+  * হাজারো পলিটেকনিক শিক্ষার্থীর দৈনন্দিন রুটিন ও টপ-শিট ব্যবহারের নির্ভরযোগ্য মাধ্যম।
+  * সেমিস্টারভিত্তিক আপডেট, ফলাফল পোর্টাল ও অফলাইন সাপোর্ট সফলভাবে পরিচালনা।
+- Contributions & Responsibilities:
+  * Academic Workflow UX Research
+  * Automated Top-Sheet Print Layout Engineering
+  * Multi-Shift Routine Parsing & Filtering
+  * Group Result & Captain Portal Design
+  * Admin Analytics & Update Management
+- Core Philosophy: "Simplify Student Routines, Amplify Learning Focus." — দৈনন্দিন একাডেমিক আনুষঙ্গিক কাজের চাপ কমলে শিক্ষার্থীরা মূল প্রকৌশল শিক্ষায় আরও বেশি মনোযোগ দিতে পারে।
+### 5. SMART ENERGY METER
+- URL: https://www.rejuyanul-haque-rifat.bro.bd/project/smart-energy-meter
+- Subtitle: রিয়েল-টাইম ভোল্টেজ, লোড অডিট ও প্রিপেইড মিটারিং
+- Category: Electrical & Power
+- Tagline: Real-Time Electrical Telemetry, Power Factor & Prepaid Protection.
+- Live Link: https://smart-energy-meter-electro-ix.vercel.app
+- Overview: SMART ENERGY METER হলো ইলেকট্রিক্যাল পাওয়ার মনিটরিং, লোড অডিট এবং প্রিপেইড এনার্জি ম্যানেজমেন্টের সমন্বিত হার্ডওয়্যার-সফটওয়্যার সিস্টেম। লাইনের ভোল্টেজ, কারেন্ট, অ্যাক্টিভ পাওয়ার, ফ্রিকোয়েন্সি, পাওয়ার ফ্যাক্টর এবং ইউনিট খরচ রিয়েল-টাইমে পর্যবেক্ষণের পাশাপাশি ওভারলোড বা ঝুঁকিপূর্ণ ভোল্টেজে সুরক্ষা প্রদান করে।
+- Primary Purpose: ভোল্টেজ, কারেন্ট, পাওয়ার, ইউনিট (kWh), ফ্রিকোয়েন্সি ও পাওয়ার ফ্যাক্টর রিয়েল-টাইম পর্যবেক্ষণ, খরচ বিশ্লেষণ, প্রিপেইড ব্যালেন্স রিচার্জ ও ওভারলোড সতর্কতা সিস্টেম।
+- Key Features:
+  * Live Electrical Telemetry: ভোল্টেজ (V), কারেন্ট (A), ওয়াট (W), এনার্জি (kWh), ফ্রিকোয়েন্সি (Hz) ও পাওয়ার ফ্যাক্টর পর্যবেক্ষণ।
+  * Prepaid Balance & Recharge: অবশিষ্ট ইউনিট বা টাকা শেষ হওয়ার আগে সতর্কতা এবং দ্রুত ডিজিটাল রিচার্জ সিস্টেম।
+  * Tariff & Safety Thresholds: ওভার-ভোল্টেজ, আন্ডার-ভোল্টেজ ও ওভারলোড সীমা নির্ধারণ এবং স্বয়ংক্রিয় প্রোটেকশন ট্রিপ।
+  * Local AP Mode & Dual Connectivity: বাইরের ইন্টারনেট না থাকলেও সরাসরি মিটারের স্থানীয় কন্ট্রোল মোডে ডেটা দেখা ও নিয়ন্ত্রণ।
+  * Offline Alert & Load Cut-Off: মিটার অফলাইন হলে বা লোড ঝুঁকিপূর্ণ হলে তাৎক্ষণিক অ্যালার্ট ও কন্ট্রোল।
+- Vision & Philosophy: সাধারণ এনালগ বা সাধারণ ডিজিটাল মিটারে ব্যবহারকারীরা বুঝতে পারেন না কখন কোন যন্ত্রে কত ইউনিট খরচ হচ্ছে বা লাইনের পাওয়ার ফ্যাক্টর ও ভোল্টেজ কেমন আছে। ইলেকট্রিক্যাল ইঞ্জিনিয়ারিংয়ের জ্ঞান প্রয়োগ করে এমন একটি স্বচ্ছ সিস্টেম তৈরি করা হয়েছে যা বিদ্যুৎ অপচয় রোধ করে এবং বৈদ্যুতিক যন্ত্রপাতি নিরাপদ রাখে।
+- Operations & Organization:
+  * Electrical & System Design: Rejuyanul Haque Rifat
+  * Hardware Scope: AC Parameter Sensing, Relay Cut-Off & Meter Calibration
+- Milestones:
+  * ইলেকট্রিক্যাল প্রজেক্ট হিসেবে সফল প্রোটোটাইপ প্রদর্শন ও লাইভ টেলিমেট্রি টেস্ট।
+  * প্রিপেইড রিচার্জ, ট্যারিফ সেটিংস ও ডুয়েল মোড অপারেশন সফলভাবে সমন্বয়।
+- Contributions & Responsibilities:
+  * AC Load & Power Factor Calculation Design
+  * Hardware Protection & Relay Cutoff Circuitry
+  * Prepaid Billing & Tariff Threshold System
+  * Live Telemetry Dashboard & Alert System
+  * Local Mode Configuration Workflow
+- Core Philosophy: "Measure Every Watt, Protect Every Circuit." — সঠিক পরিমাপ ও তাৎক্ষণিক প্রোটেকশন বিদ্যুৎ ব্যবস্থাকে নিরাপদ, সাশ্রয়ী ও বুদ্ধিমত্তাসম্পন্ন করে তোলে।
+### 6. SMART FISH BREEDER (AFBM)
+- URL: https://www.rejuyanul-haque-rifat.bro.bd/project/smart-fish-breeder
+- Subtitle: হরমোন-মুক্ত স্বয়ংক্রিয় মৎস্য প্রজনন নিয়ন্ত্রণ ব্যবস্থা
+- Category: Agri-Tech Automation
+- Tagline: Hormone-Free Natural Aquaculture Automation Driven by Sensors.
+- Live Link: https://smart-fish-breeder-aqunar.vercel.app
+- Overview: SMART FISH BREEDER (AFBM) হলো প্রাকৃতিক পরিবেশ অনুকরণ করে হরমোন-মুক্ত মৎস্য প্রজননের একটি আধুনিক স্বয়ংক্রিয় অ্যাকুয়াকালচার কন্ট্রোল সিস্টেম। মাছের প্রজননের জন্য পানির তাপমাত্রা, অক্সিজেন, পানির স্রোত ও পরিবেশগত শর্তগুলো স্বয়ংক্রিয়ভাবে নিয়ন্ত্রণ করে কৃত্রিম ও ক্ষতিকর হরমোন ছাড়াই প্রজনন প্রক্রিয়াকে সহজ করা এর লক্ষ্য।
+- Primary Purpose: পানির তাপমাত্রা, অক্সিজেন, পিএইচ এবং প্রাকৃতিক পানির স্রোত স্বয়ংক্রিয়ভাবে নিয়ন্ত্রণ ও পর্যবেক্ষণ করে কৃত্রিম হরমোনের ব্যবহার ছাড়াই মাছের প্রজনন উপযোগী পরিবেশ তৈরি।
+- Key Features:
+  * Species-Specific Breeding Profiles: প্রতিটি মাছের প্রজাতির জন্য আলাদা তাপমাত্রা, অক্সিজেন ও প্রবাহ মানদণ্ড সংরক্ষণ ও স্বয়ংক্রিয় মোড।
+  * Multi-Relay Actuator Control: হিটার, অক্সিজেন এয়ারেটর, সার্কুলেশন পাম্প ও ওয়েভ অ্যাকচুয়েটরের স্বয়ংক্রিয় বা ম্যানুয়াল গ্রিড নিয়ন্ত্রণ।
+  * Real-Time Water Telemetry: পানির তাৎক্ষণিক অবস্থা পর্যবেক্ষণ ও পরিবেশগত ভারসাম্যহীনতায় সতর্কবার্তা।
+  * AquaBot Smart Guidance: হ্যাচারি পরিচালনাকারীদের তাৎক্ষণিক পরামিতি সহায়তা ও নির্দেশনার জন্য ডিজিটাল অ্যাসিস্ট্যান্ট।
+  * Local Mode Hardware Sync: ইন্টারনেট ছাড়াই হ্যাচারিতে স্থানীয় নেটওয়ার্কে নিরবচ্ছিন্ন পাম্প ও রিলে কন্ট্রোল।
+- Vision & Philosophy: মৎস্য হ্যাচারিতে প্রজননের জন্য অতিরিক্ত কৃত্রিম হরমোনের ব্যবহার মাছের গুণগত মান এবং মানবস্বাস্থ্যের জন্য উদ্বেগের কারণ। অথচ সঠিক তাপমাত্রা ও বৃষ্টির প্রাকৃতিক প্রবাহ অনুকরণ করা গেলে প্রাকৃতিক প্রজনন সম্ভব। এই মেকাট্রনিক ও সেন্সর-ভিত্তিক সিস্টেমটি হ্যাচারিতে ঠিক সেই প্রাকৃতিক পরিবেশই অটোমেটেডভাবে তৈরি করে।
+- Operations & Organization:
+  * Automation & Hardware Lead: Rejuyanul Haque Rifat
+  * Control Mechanism: Multi-Parameter Environmental Sensing & Relay Automation
+- Milestones:
+  * হরমোন-মুক্ত কৃত্রিম প্রাকৃতিক প্রজনন মডেল (AFBM) নকশা ও সফল প্রদর্শনী।
+  * মাছের প্রজাতি অনুযায়ী কাস্টম প্রোফাইল ও রিলে গ্রিড সিস্টেম তৈরি।
+- Contributions & Responsibilities:
+  * Environmental Control Logic & Calibration
+  * Multi-Channel Relay & Pump Actuation Design
+  * Species Breeding Profile Data Modeling
+  * Live Control Interface & AquaBot Integration
+  * Dual-Mode Local Hardware Sync Flow
+- Core Philosophy: "Natural Breeding Through Smart Environmental Precision." — প্রকৃতির নিয়মকে প্রযুক্তির মাধ্যমে নিখুঁতভাবে সহায়তা করলেই নিরাপদ খাদ্য ও টেকসই মৎস্যসম্পদ গড়ে তোলা সম্ভব।
+### 7. SMART IRRIGATION SYSTEM
+- URL: https://www.rejuyanul-haque-rifat.bro.bd/project/smart-irrigation
+- Subtitle: মাটির আর্দ্রতাভিত্তিক স্বয়ংক্রিয় কৃষি সেচ ব্যবস্থা
+- Category: Electrical & Agri-Tech
+- Tagline: Automated Watering & Electrical Pump Protection for Smart Farming.
+- Overview: SMART IRRIGATION SYSTEM হলো কৃষিজমির মাটির আর্দ্রতা ও জলাধারের পানির স্তর বিশ্লেষণ করে স্বয়ংক্রিয় সেচ পরিচালনার একটি ইলেকট্রিক্যাল ও অটোমেশন প্রজেক্ট। অতিরিক্ত পানি ও বিদ্যুৎ অপচয় বন্ধ করার পাশাপাশি পাম্পের ড্রাই-রান এবং ওভারফ্লো থেকে বৈদ্যুতিক মোটরকে সুরক্ষা দেওয়া এর অন্যতম বৈশিষ্ট্য।
+- Primary Purpose: ফসলের জমির মাটির আর্দ্রতা ও জলাধারের পানির স্তর অনুযায়ী স্বয়ংক্রিয় বা রিমোট পাম্প নিয়ন্ত্রণ এবং ওভারফ্লো বা ড্রাই-রান সুরক্ষা ব্যবস্থা।
+- Key Features:
+  * Soil Moisture Threshold Control: মাটি শুষ্ক হলে স্বয়ংক্রিয়ভাবে সেচ পাম্প চালু এবং পর্যাপ্ত আর্দ্রতায় পাম্প বন্ধ।
+  * Auto & Manual Mode Switch: প্রয়োজন অনুযায়ী স্বয়ংক্রিয় সেন্সর মোড অথবা সরাসরি ম্যানুয়াল রিমোট পাম্প নিয়ন্ত্রণ।
+  * Water Tank & Dry-Run Protection: পানির উৎস খালি থাকলে পাম্প বন্ধ রেখে মোটর পুড়ে যাওয়ার ঝুঁকি প্রতিরোধ।
+  * Local Mode Agricultural Control: মাঠে বা দূরবর্তী অঞ্চলে সরাসরি স্থানীয় কন্ট্রোল মোডে নিরবচ্ছিন্ন পরিচালনা।
+- Vision & Philosophy: অপরিকল্পিত সেচ ব্যবস্থায় যেমন বিপুল পরিমাণ ভূগর্ভস্থ পানি অপচয় হয়, তেমনি ভোল্টেজ ও পানি না থাকার কারণে পাম্প মোটর প্রায়ই নষ্ট হয়। তাই ইলেকট্রিক্যাল প্রোটেকশন এবং সেন্সর অটোমেশনকে একত্রিত করে কৃষকের শ্রম ও খরচ উভয়ই কমানোর উদ্যোগ নেওয়া হয়।
+- Operations & Organization:
+  * Lead Engineer: Rejuyanul Haque Rifat (Team Delta-8)
+  * Focus: ইলেকট্রিক্যাল ইঞ্জিনিয়ারিং ফিল্ড ও এগ্রি-অটোমেশন প্রজেক্ট
+- Milestones:
+  * ইলেকট্রিক্যাল ইঞ্জিনিয়ারিং প্রজেক্ট হিসেবে সফল ফিল্ড-লেভেল ডেমোনস্ট্রেশন।
+  * অটো-ম্যানুয়াল হাইব্রিড কন্ট্রোল ও মোটর প্রোটেকশন সমন্বয়।
+- Contributions & Responsibilities:
+  * Pump Control & Motor Protection Wiring
+  * Moisture Sensor Threshold Logic
+  * Hardware-Interface Synchronization
+  * Dual Connectivity Field Operation Design
+- Core Philosophy: "Every Drop & Every Watt Counts in Modern Agriculture." — সঠিক সময়ে সঠিক পরিমাণ সেচ নিশ্চিত করে কৃষি উৎপাদন বাড়ানো এবং প্রকৃতি ও বিদ্যুতের সাশ্রয় করাই আমাদের লক্ষ্য।
+### 8. SMART TRAFFIC SOLVING
+- URL: https://www.rejuyanul-haque-rifat.bro.bd/project/smart-traffic-solving
+- Subtitle: ৪-মুখী যানবাহনের ঘনত্বভিত্তিক ডাইনামিক সিগন্যাল মডেল
+- Category: Smart City Control
+- Tagline: Adaptive Intersection Control & Priority Emergency Override.
+- Live Link: https://smart-traffic-solving.vercel.app
+- Overview: SMART TRAFFIC SOLVING হলো শহরের ব্যস্ত চার রাস্তার মোড়ে প্রচলিত স্থির টাইমারের বদলে গাড়ির বাস্তব ঘনত্ব অনুযায়ী সিগন্যাল পরিচালনার একটি স্মার্ট ট্রাফিক কন্ট্রোল মডেল। East, West, North এবং South—চারটি লেনের রিয়েল-টাইম গাড়ির চাপ বিশ্লেষণ করে এটি স্বয়ংক্রিয়ভাবে সবুজ বাতির সময় নির্ধারণ করে এবং জরুরি মুহূর্তে পুলিশ বা অ্যাম্বুলেন্সের জন্য ম্যানুয়াল ওভাররাইড প্রদান করে।
+- Primary Purpose: চারদিকের সড়কের (East, West, North, South) গাড়ির ঘনত্ব রিয়েল-টাইমে পরিমাপ করে স্বয়ংক্রিয়ভাবে গ্রিন-সিগন্যালের সময় নির্ধারণ এবং প্রয়োজনে ম্যানুয়াল ওভাররাইড সুবিধা।
+- Key Features:
+  * 4-Way Real-Time Density Sensing: চারটি লেনের গাড়ির সারির ঘনত্ব তাৎক্ষণিক শনাক্ত করে সিগন্যাল প্রাধান্য নির্ধারণ।
+  * Dynamic Green Time Allocation: যে রাস্তায় গাড়ি বেশি সেখানে বেশি সময় এবং ফাঁকা রাস্তা দ্রুত অতিক্রম করার বুদ্ধিমত্তা।
+  * Emergency Priority Override: অ্যাম্বুলেন্স বা ফায়ার সার্ভিসের গাড়ি এলে তাৎক্ষণিকভাবে নির্দিষ্ট লেন মুক্ত করার ব্যবস্থা।
+  * Police Manual Control & Offline Safety: বিশেষ পরিস্থিতিতে ট্রাফিক নিয়ন্ত্রকের ম্যানুয়াল কন্ট্রোল ও নিরাপদ ফলব্যাক মোড।
+- Vision & Philosophy: একটি খালি রাস্তায় সবুজ বাতি জ্বলে থাকা আর অন্য পাশে শত শত গাড়ি আটকে থাকা—প্রচলিত ফিক্সড-টাইমার সিগন্যালের বড় সমস্যা। এতে মূল্যবান সময় ও জ্বালানি নষ্ট হয়। রাস্তার বাস্তব অবস্থাকে সেন্সরের মাধ্যমে বুঝে বুদ্ধিমান ট্রাফিক নিয়ন্ত্রণ মডেল তৈরি করাই ছিল এই প্রজেক্টের মূল চালিকাশক্তি।
+- Operations & Organization:
+  * Concept & Control Developer: Rejuyanul Haque Rifat
+  * Architecture: Hardware Road-Density Model + Live Traffic Control Interface
+- Milestones:
+  * ৪-মুখী ডাইনামিক ট্রাফিক মডেল নির্মাণ ও রিয়েল-টাইম ড্যাশবোর্ড প্রদর্শনী।
+  * ইমারজেন্সি ওভাররাইড ও পুলিশ ম্যানুয়াল কন্ট্রোল মোড সফলভাবে কার্যকর।
+- Contributions & Responsibilities:
+  * 4-Lane Adaptive Timing Algorithm
+  * Intersection Model Hardware Fabrication
+  * Emergency Vehicle Priority Override Flow
+  * Live Control Console Design
+- Core Philosophy: "Roads Should Flow With Reality, Not Rigid Clocks." — বাস্তব ডেটানির্ভর ট্রাফিক নিয়ন্ত্রণ শহরের মানুষের যাতায়াতকে আরও দ্রুত, শান্ত ও জ্বালানি-সাশ্রয়ী করে তুলতে পারে।
+### 9. SMART RAIL PASSENGER
+- URL: https://www.rejuyanul-haque-rifat.bro.bd/project/smart-rail-passenger
+- Subtitle: ডিজিটাল রেল টিকিটিং, স্মার্ট কার্ড ও স্টেশন গেট কন্ট্রোল
+- Category: Smart Transit System
+- Tagline: Unified Passenger, Counter & TTE Verification Ecosystem.
+- Overview: SMART RAIL PASSENGER হলো রেলওয়ে যাত্রীসেবা, স্টেশন কাউন্টার এবং টিটিই (TTE) টিকিট যাচাইকরণ প্রক্রিয়াকে ডিজিটাল স্মার্ট কার্ড ও স্বয়ংক্রিয় গেট সিস্টেমের সাথে সমন্বয় করার একটি পূর্ণাঙ্গ প্রোটোটাইপ। যাত্রীদের লাইনে দাঁড়ানোর ভোগান্তি কমিয়ে স্মার্ট কার্ড ট্যাপের মাধ্যমে দ্রুত টিকিট সংগ্রহ, ট্রেন ভ্রমণ এবং গেট অ্যাক্সেস নিয়ন্ত্রণ করা এর মূল কাজ।
+- Primary Purpose: যাত্রীদের ডিজিটাল টিকিট বুকিং, স্মার্ট কার্ড ট্যাপ, কাউন্টার ও টিটিই (TTE) যাচাইকরণ এবং কার্ড ভেরিফিকেশনের মাধ্যমে স্বয়ংক্রিয় স্টেশন গেট নিয়ন্ত্রণ ব্যবস্থা।
+- Key Features:
+  * Passenger App & Smart Card Sync: যাত্রীর ডিজিটাল অ্যাকাউন্টে টিকিট বুকিং, কার্ড ব্যালেন্স দেখা এবং ডিজিটাল পাস ব্যবহার।
+  * Counter Ticketing Module: স্টেশন কাউন্টার থেকে দ্রুত টিকিট ইস্যু, যাত্রী তালিকা ও বিক্রয়ের হিসাব ব্যবস্থাপনা।
+  * TTE On-Train Verification: ভ্রাম্যমাণ টিকিট পরীক্ষকের (TTE) জন্য তাৎক্ষণিক বৈধ বা অবৈধ টিকিট যাচাই প্যানেল।
+  * Automated Station Gate Control: বৈধ কার্ড বা টিকিট ট্যাপ করলেই স্টেশনের গেট খোলার হার্ডওয়্যার ইন্টিগ্রেশন।
+  * Offline Data Resilience: নেটওয়ার্ক অস্থির থাকলেও কাউন্টার ও গেট ভেরিফিকেশন চালিয়ে যাওয়ার ক্ষমতা।
+- Vision & Philosophy: রেলস্টেশনে টিকিট কাটা, লাইন পেরোনো এবং ট্রেনের ভেতরে টিকিট চেকিং—এই পুরো প্রক্রিয়াটি এখনো কাগজ ও সময়সাপেক্ষ ব্যবস্থার ওপর নির্ভরশীল। যাত্রী, কাউন্টার ও টিটিই-কে একই ইকোসিস্টেমে সংযুক্ত করে আধুনিক মেট্রো-সমতুল্য অভিজ্ঞতা তৈরির লক্ষ্যেই এই সিস্টেম।
+- Operations & Organization:
+  * System Architect: Rejuyanul Haque Rifat
+  * Modules: Passenger Portal, Station Counter, TTE Verifier & Hardware Gate
+- Milestones:
+  * একই সিস্টেমে প্যাসেঞ্জার, কাউন্টার, টিটিই এবং গেট হার্ডওয়্যারের সফল সমন্বয়।
+  * স্মার্ট কার্ড যাচাই ও স্বয়ংক্রিয় গেট অ্যাকচুয়েশন প্রোটোটাইপ সম্পন্ন।
+- Contributions & Responsibilities:
+  * Multi-Role Transit Architecture (Passenger, Counter, TTE)
+  * Smart Card Tap & Station Gate Hardware Control
+  * Ticketing & Validation Rules Design
+  * Offline Queue & Sync Handling
+- Core Philosophy: "Seamless Journeys Begin With Smart Access." — ক্যাশলেস, স্বচ্ছ এবং ঝামেলামুক্ত রেল যোগাযোগ ব্যবস্থা গড়ে তুলতে সমন্বিত ডিজিটাল ইকোসিস্টেমই ভবিষ্যৎ।
+### 10. RESCUE ROBOT
+- URL: https://www.rejuyanul-haque-rifat.bro.bd/project/rescue-robot
+- Subtitle: দুর্যোগ ও ঝুঁকিপূর্ণ পরিবেশে উদ্ধার সহায়ক রোবোটিক সিস্টেম
+- Category: Robotics & Hardware
+- Tagline: Engineered Hardware Built to Enter Where Humans Cannot.
+- Overview: RESCUE ROBOT হলো অগ্নিকাণ্ড, ধসে পড়া ভবন বা দুর্গম ও ঝুঁকিপূর্ণ পরিবেশে উদ্ধার অভিযানের পূর্বে পরিস্থিতি পর্যবেক্ষণ ও প্রাথমিক সহায়তা প্রদানের জন্য নির্মিত একটি হার্ডওয়্যার প্রোটোটাইপ। উচ্চ-টর্ক চ্যাসিস, দূরবর্তী নিয়ন্ত্রণ এবং শক্তিশালী মেকানিক্যাল ফ্যাব্রিকেশনের সমন্বয়ে এটি কঠিন রাস্তাতেও স্থিতিশীলভাবে চলাচল করতে সক্ষম।
+- Primary Purpose: ঝুঁকিপূর্ণ বা দুর্গম স্থানে প্রবেশ করে দূরবর্তী নিয়ন্ত্রণের মাধ্যমে প্রাথমিক পর্যবেক্ষণ, বাধা শনাক্তকরণ ও উদ্ধার কাজে সহায়তাকারী রোবোটিক প্রোটোটাইপ।
+- Key Features:
+  * High-Torque All-Terrain Drive: অমসৃণ, ভাঙাচোরা ও বাধাযুক্ত রাস্তায় চলাচলের উপযোগী শক্তিশালী মোটর ও গিয়ার ড্রাইভ।
+  * Custom Welded Chassis Fabrication: ওয়েল্ডিং ও মেটাল ফ্যাব্রিকেশনে তৈরি মজবুত ও আঘাত-সহনশীল রোবট কাঠামো।
+  * Remote Operation & Obstacle Sensing: নিরাপদ দূরত্ব থেকে রোবট পরিচালনা ও সামনের বাধা শনাক্তকরণের ব্যবস্থা।
+  * Heavy Power Distribution Design: দীর্ঘ সময় পরিচালনার জন্য নির্ভরযোগ্য ব্যাটারি ও হাই-কারেন্ট পাওয়ার ডিস্ট্রিবিউশন।
+- Vision & Philosophy: দুর্যোগের সময় উদ্ধারকর্মীরা অনেক সময় অজানা বিপদের মধ্যে সরাসরি প্রবেশ করতে বাধ্য হন, যা মারাত্মক প্রাণহানির ঝুঁকি তৈরি করে। প্রথমে একটি রোবট পাঠিয়ে ভেতরের অবস্থা যাচাই করা গেলে উদ্ধারকারীরা অনেক বেশি নিরাপদ ও প্রস্তুত থাকতে পারেন।
+- Operations & Organization:
+  * Builder & Fabricator: Rejuyanul Haque Rifat (RoboForce R&D)
+  * Engineering Focus: Mechanical Chassis, Power Drive & Rescue Actuation
+- Milestones:
+  * নিজস্ব ওয়ার্কশপে সম্পূর্ণ কাস্টম ফ্যাব্রিকেটেড রেসকিউ রোবট নির্মাণ।
+  * প্রযুক্তি মেলা ও রোবোটিক্স প্রতিযোগিতায় প্রদর্শনী ও প্রশংসা অর্জন।
+- Contributions & Responsibilities:
+  * Chassis Design, Cutting & Welding Fabrication
+  * High-Current Motor Driver & Battery Engineering
+  * Remote Control Communication Integration
+  * Field Terrain Testing & Troubleshooting
+- Core Philosophy: "Robots Must Stand in Danger So Humans Stay Safe." — মানুষের জীবন রক্ষায় প্রকৌশল ও রোবোটিক্সের সম্মিলিত ব্যবহারই সবচেয়ে অর্থবহ উদ্ভাবন।
+### 11. SMART HOME SECURITY
+- URL: https://www.rejuyanul-haque-rifat.bro.bd/project/smart-home-security
+- Subtitle: স্বয়ংক্রিয় নিরাপত্তা পর্যবেক্ষণ ও অনুপ্রবেশ সতর্কতা সিস্টেম
+- Category: Security Automation
+- Tagline: Reliable Electronic Access Control & Instant Perimeter Alerts.
+- Overview: SMART HOME SECURITY হলো বাসাবাড়ি, ল্যাব কিংবা কর্মশালার প্রবেশপথ সুরক্ষিত রাখা এবং অননুমোদিত অনুপ্রবেশ তাৎক্ষণিক শনাক্ত করার একটি সাশ্রয়ী ইলেকট্রনিক সিস্টেম। অ্যাক্সেস কন্ট্রোল, সেন্সর মনিটরিং এবং তাৎক্ষণিক অ্যালার্ম বা অ্যালার্ট ব্যবস্থা একসাথে কাজ করে নিরবচ্ছিন্ন নিরাপত্তা নিশ্চিত করে।
+- Primary Purpose: বাসাবাড়ি ও কর্মশালার প্রবেশপথ সুরক্ষা, অনুপ্রবেশ শনাক্তকরণ, স্বয়ংক্রিয় লক নিয়ন্ত্রণ ও তাৎক্ষণিক জরুরি সতর্কতা প্রদানের সমন্বিত নিরাপত্তা ব্যবস্থা।
+- Key Features:
+  * Perimeter Intrusion Detection: প্রবেশপথ বা সংরক্ষিত জোনে অননুমোদিত প্রবেশ তাৎক্ষণিকভাবে শনাক্ত করা।
+  * Automated Access & Lock Control: বৈধ অনুমোদন যাচাইয়ের ভিত্তিতে দরজা বা গেটের লক স্বয়ংক্রিয়ভাবে খোলা ও বন্ধ।
+  * Instant Siren & Digital Alert: সন্দেহজনক কার্যকলাপ ঘটলে তাৎক্ষণিক শব্দ সতর্কতা ও ব্যবহারকারীর কাছে নোটিফিকেশন।
+  * Backup Fault Resilience: বিদ্যুৎ বা নেটওয়ার্ক সমস্যায় নিরাপত্তা লজিক অকার্যকর না হয়ে ব্যাকআপ ব্যবস্থায় কাজ করা।
+- Vision & Philosophy: উন্নত নিরাপত্তা ব্যবস্থা সাধারণত বেশ ব্যয়বহুল হওয়ায় সাধারণ পরিবার ও ছোট কর্মশালার নাগালের বাইরে থাকে। তাই সহজলভ্য ইলেকট্রনিক কম্পোনেন্ট ও বুদ্ধিমান কন্ট্রোল ডিজাইনের মাধ্যমে কার্যকর নিরাপত্তা সবার জন্য সহজলভ্য করাই ছিল লক্ষ্য।
+- Operations & Organization:
+  * Designer & Builder: Rejuyanul Haque Rifat
+  * Focus: Residential & Workshop Security Engineering
+- Milestones:
+  * ওয়ার্কশপ ও আবাসিক নিরাপত্তার জন্য কার্যকর ইলেকট্রনিক সিকিউরিটি প্রোটোটাইপ তৈরি।
+  * স্বল্প খরচে উচ্চ-নির্ভরযোগ্যতা ও তাৎক্ষণিক অ্যালার্ট রেসপন্স যাচাই।
+- Contributions & Responsibilities:
+  * Electronic Access & Locking Circuit Design
+  * Perimeter Sensor Calibration & Filtering
+  * Fault-Tolerant Alert & Power Design
+  * Compact Hardware Enclosure Prototyping
+- Core Philosophy: "Everyday Peace of Mind Through Reliable Protection." — নিরাপত্তা কোনো বিলাসিতা নয়; সাশ্রয়ী ও নির্ভুল প্রযুক্তির মাধ্যমে প্রতিটি ঘর ও কর্মশালা সুরক্ষিত রাখা সম্ভব।
+### 12. NORTH HOSTEL & UNITY FLOOR
+- URL: https://www.rejuyanul-haque-rifat.bro.bd/project/north-hostel
+- Subtitle: ছাত্রাবাসের মিল-বাজার ব্যবস্থাপনা ও আবাসিক কমিউনিটি
+- Category: Campus & Hostel
+- Tagline: Paperless Meal Accounting & Connected Hostel Life.
+- Live Link: https://north-hostel-m-m.web.app
+- Overview: বগুড়া পলিটেকনিক ইনস্টিটিউটের উত্তর প্রান্তিক ছাত্রাবাসের প্রতিদিনের মিল হিসাব, বাজার খরচ এবং ৩য় তলা পূর্ব ব্লকের (Unity Floor) আবাসিক জীবনের ডিজিটাল ব্যবস্থাপনা সিস্টেম। হাতে লেখা খাতার ঝামেলা ও মাস শেষে মিল-খরচের ভুল এড়িয়ে প্রতিটি শিক্ষার্থীর জন্য স্বচ্ছ ও সহজ হিসাব নিশ্চিত করতেই এটি তৈরি করা হয়েছে।
+- Primary Purpose: বগুড়া পলিটেকনিকের উত্তর প্রান্তিক ছাত্রাবাসের দৈনিক মিল, বাজার খরচ, মাসিক অডিট ও নোটিশ বোর্ড পরিচালনা এবং ৩য় তলা পূর্ব ব্লকের (Unity Floor) আবাসিক সদস্যদের স্মৃতি ও ইভেন্ট সংরক্ষণ।
+- Key Features:
+  * Daily Meal & Bazar Tracking: প্রতিদিনের সকাল-দুপুর-রাতের মিল হিসাব এবং দৈনন্দিন বাজার খরচের নির্ভুল রেকর্ড।
+  * Automated Monthly Audit: মাস শেষে মিল রেট, জমা টাকা এবং বকেয়া বা পাওনার স্বয়ংক্রিয় হিসাব।
+  * Room & Border Directory: রুম নম্বর, আবাসিক শিক্ষার্থীদের প্রোফাইল ও ডিজিটাল হোস্টেল আইডি কার্ড।
+  * Digital Notice & Announcements: ছাত্রাবাসের জরুরি নোটিশ, নিয়মাবলি ও সিদ্ধান্ত সবার কাছে দ্রুত পৌঁছে দেওয়া।
+  * Unity Floor Community Archive: ৩য় তলা পূর্ব ব্লকের ইভেন্ট, ছবি, বন্ধুত্ব ও আবাসিক স্মৃতিগুলোর স্থায়ী সংগ্রহশালা।
+- Vision & Philosophy: ছাত্রাবাসে মিল ও বাজারের হিসাব নিয়ে প্রতি মাসে ভুল বোঝাবুঝি ও অতিরিক্ত পরিশ্রম শিক্ষার্থীদের স্বাভাবিক পড়াশোনায় ব্যাঘাত ঘটায়। এই ডিজিটাল প্ল্যাটফর্মের মাধ্যমে যে কেউ যেকোনো সময় নিজের মিল ও জমার অবস্থা স্বচ্ছভাবে দেখতে পারে এবং ফ্লোরের সবাই এক বন্ধনে যুক্ত থাকে।
+- Operations & Organization:
+  * Concept & Developer: Rejuyanul Haque Rifat
+  * Location: উত্তর প্রান্তিক ছাত্রাবাস ও Unity Floor (৩য় তলা পূর্ব ব্লক), BPI
+  * Management Modules: Admin, Room, Border & Submission Control
+- Milestones:
+  * পুরো ছাত্রাবাসের দৈনন্দিন মিল ও বাজার হিসাব কাগজবিহীন ব্যবস্থায় রূপান্তর।
+  * Unity Floor-এর আবাসিক শিক্ষার্থীদের ডিজিটাল প্রোফাইল ও স্মৃতি আর্কাইভ চালু।
+  * ছাত্রাবাসে শতভাগ স্বচ্ছ মাসিক হিসাব ও দ্রুত নোটিশ আদান-প্রদান নিশ্চিতকরণ।
+- Contributions & Responsibilities:
+  * Meal & Ledger Automation Logic Design
+  * Hostel Admin & Resident Role Management
+  * Digital ID Card & Border Profile Flow
+  * Mobile-Friendly Daily Entry Experience
+  * Community Gallery & Notice System Design
+- Core Philosophy: "Transparency Builds Trust in Every Shared Roof." — স্বচ্ছ হিসাব ও সৌহার্দ্যপূর্ণ ডিজিটাল সংযোগ ছাত্রাবাস জীবনকে আরও সুন্দর, শান্ত ও সুশৃঙ্খল করে তোলে।
+### 13. KHETLAL SPORTS UNIVERSE
+- URL: https://www.rejuyanul-haque-rifat.bro.bd/project/khetlal-sports
+- Subtitle: উপজেলার ক্রীড়া প্রতিযোগিতা, অ্যাথলেট ও ফিটনেস প্ল্যাটফর্ম
+- Category: Sports Ecosystem
+- Tagline: Uniting Local Athletes, Events & Fitness Culture Under One Platform.
+- Live Link: https://khetlal-sports-universe.web.app
+- Overview: KHETLAL SPORTS UNIVERSE ক্ষেতলাল উপজেলার বিভিন্ন ক্রীড়া ইভেন্ট, খেলোয়াড় এবং ফিটনেস কার্যক্রমকে একীভূত করার একটি পূর্ণাঙ্গ ডিজিটাল স্পোর্টস প্ল্যাটফর্ম। ক্রিকেট, ফুটসাল, ম্যারাথন, দাবা ও ই-স্পোর্টসসহ বহুমুখী টুর্নামেন্ট পরিচালনা এবং তরুণ খেলোয়াড়দের ডিজিটাল পরিচিতি গড়ে তুলতে এটি কাজ করে।
+- Primary Purpose: ক্ষেতলাল উপজেলার ক্রিকেট, ফুটসাল, ম্যারাথন, দাবা, ই-স্পোর্টস এবং ফিটনেস উইংস কার্যক্রম একত্রিত করে খেলোয়াড় নিবন্ধন, ইভেন্ট ম্যানেজমেন্ট ও ডিজিটাল অ্যাথলেট প্রোফাইল প্রদান।
+- Key Features:
+  * Multi-Sport Categories: ক্রিকেট, ফুটসাল, ম্যারাথন, দাবা, ই-স্পোর্টসসহ বিভিন্ন খেলার আলাদা বিভাগ ও সিজন নিয়ন্ত্রণ।
+  * Digital Athlete Registration & Profile: খেলোয়াড়দের অনলাইন নিবন্ধন, ব্যক্তিগত রেকর্ড, পরিসংখ্যান ও অ্যাথলেট প্রোফাইল।
+  * Fitness Wings & Community Engagement: নিয়মিত শরীরচর্চা ও ফিটনেস চ্যালেঞ্জে তরুণদের উদ্বুদ্ধ করার মডিউল।
+  * Event Entry & Payment Verification: ইভেন্ট নিবন্ধন ফি সংগ্রহ, যাচাইকরণ ও স্বচ্ছ লেনদেন হাব।
+  * Analytics & Organizer Dashboard: অংশগ্রহণকারীর সংখ্যা, ক্যাটাগরি পরিসংখ্যান ও ইভেন্ট নিয়ন্ত্রণের কেন্দ্রীয় ড্যাশবোর্ড।
+- Vision & Philosophy: উপজেলা ও তৃণমূল পর্যায়ে বহু প্রতিভাবান খেলোয়াড় থাকলেও সুসংগঠিত ইভেন্ট এবং রেকর্ড সংরক্ষণের অভাবে তাদের পরিচিতি সীমাবদ্ধ থেকে যায়। তাই সব খেলাধুলা ও ফিটনেস উদ্যোগকে একটি আধুনিক ডিজিটাল কাঠামোয় নিয়ে আসার পরিকল্পনা বাস্তবায়ন করা হয়।
+- Operations & Organization:
+  * Architect & Developer: Rejuyanul Haque Rifat
+  * Scope: ক্ষেতলাল উপজেলা ক্রীড়া অঙ্গন ও ফিটনেস কমিউনিটি
+  * Administration: Sports Category, Registration & Analytics Management
+- Milestones:
+  * উপজেলার বহুমুখী ক্রীড়া ও ফিটনেস ইভেন্টের জন্য প্রথম সমন্বিত ডিজিটাল মঞ্চ।
+  * অনুষ্ঠানিক উদ্বোধন ও শত শত স্থানীয় অ্যাথলেটের ডিজিটাল অন্তর্ভুক্তি।
+- Contributions & Responsibilities:
+  * Sports Ecosystem Planning & Architecture
+  * Multi-Category Tournament Portal Design
+  * Athlete Profile & Registration Workflow
+  * Payment Hub & Admin Analytics Setup
+  * Inauguration Event Branding & Digital Launch
+- Core Philosophy: "Empowering Grassroots Talent Through Structured Sport." — সুসংগঠিত ডিজিটাল ব্যবস্থাপনা তৃণমূল ক্রীড়াঙ্গনকে আরও স্বচ্ছ, প্রতিযোগিতামূলক ও প্রাণবন্ত করে তোলে।
+### 14. BPF TOURNAMENT ZONE
+- URL: https://www.rejuyanul-haque-rifat.bro.bd/project/bpf-tournament
+- Subtitle: ক্রিকেট টুর্নামেন্ট, টিম ড্র ও লাইভ স্কোরিং সিস্টেম
+- Category: Live Sports Control
+- Tagline: Pro-Grade Live Scoring & Management for Local Cricket.
+- Live Link: https://bpf-tournament-zone.web.app
+- Overview: BPF TOURNAMENT ZONE হলো স্থানীয় ক্রিকেট টুর্নামেন্টগুলোর নিবন্ধন, দল বণ্টন, ম্যাচ ফিক্সচার এবং রিয়েল-টাইম লাইভ স্কোরিং পরিচালনার জন্য তৈরি একটি ডেডিকেটেড স্পোর্টস সিস্টেম। মাঠের প্রতিটি বল, রান, উইকেট এবং পয়েন্ট টেবিল যেন দর্শক ও খেলোয়াড়রা তাৎক্ষণিক দেখতে পায়—তার সম্পূর্ণ ডিজিটাল ব্যবস্থা এতে রয়েছে।
+- Primary Purpose: স্থানীয় ক্রিকেট টুর্নামেন্টের জন্য প্লেয়ার রেজিস্ট্রেশন, টিম গঠন, ফিক্সচার, পয়েন্ট টেবিল ও তাৎক্ষণিক লাইভ স্কোরবোর্ড পরিচালনার পূর্ণাঙ্গ ব্যবস্থাপনা।
+- Key Features:
+  * Player Registration & Entry: খেলোয়াড়দের ভূমিকা (ব্যাটসম্যান, বোলার, অলরাউন্ডার) অনুযায়ী অনলাইন নিবন্ধন ও যাচাই।
+  * Team Draw & Squad Builder: নিরপেক্ষ টিম ড্র, দল বিভাজন ও ক্যাপ্টেন/স্কোয়াড তালিকা প্রকাশ।
+  * Real-Time Live Scoreboard: ম্যাচ চলাকালীন প্রতিটি বল, ওভার, রান রেট ও উইকেটের লাইভ আপডেট।
+  * Automated Fixture & Point Table: ম্যাচের সময়সূচি, জয়-পরাজয়, রান রেট (NRR) ও পয়েন্ট টেবিল।
+  * Fee Tracking & Admin Analytics: নিবন্ধন ফি যাচাইকরণ এবং টুর্নামেন্টের সামগ্রিক পরিসংখ্যান পর্যবেক্ষণ।
+- Vision & Philosophy: স্থানীয় টুর্নামেন্টগুলোতে খাতা-কলমে স্কোর রাখা এবং পয়েন্ট টেবিল হিসাব করতে প্রায়ই জটিলতা ও বিতর্ক সৃষ্টি হয়। দর্শকরাও দূর থেকে ম্যাচের অবস্থা জানতে পারেন না। সেই সমস্যা দূর করতেই একটি সহজ মোবাইল স্কোর কন্ট্রোল ও পাবলিক লাইভ স্কোরবোর্ড তৈরি করা হয়েছে।
+- Operations & Organization:
+  * Creator & System Developer: Rejuyanul Haque Rifat
+  * Match Operations: Scorer Admin, Fixture Panel & Payment Verification
+- Milestones:
+  * স্থানীয় ক্রিকেট লিগে কাগজবিহীন লাইভ স্কোরিং ও ডিজিটাল ফিক্সচার চালু।
+  * খেলোয়াড়, দল ও দর্শকদের জন্য তাৎক্ষণিক ম্যাচ আপডেট নিশ্চিতকরণ।
+- Contributions & Responsibilities:
+  * Live Scoring Logic & State Flow
+  * Tournament Registration & Draw System
+  * Public Scoreboard & Fixture Interface
+  * Organizer Admin Dashboard & Analytics
+- Core Philosophy: "Every Local Match Deserves Real-Time Precision." — নির্ভুল স্কোরিং ও স্বচ্ছ পরিসংখ্যান প্রতিটি আঞ্চলিক টুর্নামেন্টের মান ও আনন্দ বহুগুণ বাড়িয়ে দেয়।

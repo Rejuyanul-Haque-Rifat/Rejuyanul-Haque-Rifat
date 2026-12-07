@@ -1,0 +1,59 @@
+# Rejuyanul Haque Rifat
+
+> Electrical Engineering student at Bogura Government Polytechnic Institute, Founder & Executive Director of RoboForce Innovation Hub, and creator of civic, humanitarian, robotics, automation, and modern tech platforms serving 10,000+ active users across Bangladesh.
+
+## Identity & Quick Facts
+- Full Name: Rejuyanul Haque Rifat (রেজওয়ানুল হক রিফাত)
+- Location: Bogura, Bangladesh
+- Education: Diploma in Electrical Engineering (Session 23-24), Bogura Government Polytechnic Institute
+- Organization: Founder & Executive Director, RoboForce Innovation Hub (Bogura & Joypurhat chapters, 120+ members, 45+ completed projects, 25+ workshops, 15+ awards)
+- Operational Scale: 10,000+ active users across civic, humanitarian, campus, sports, and smart automation platforms
+- Portfolio URL: https://www.rejuyanul-haque-rifat.bro.bd/
+- Full Structured Knowledge Document: https://www.rejuyanul-haque-rifat.bro.bd/llms-full.txt
+- Sitemap: https://www.rejuyanul-haque-rifat.bro.bd/sitemap.xml
+
+## Core Domains & Skill Proficiency
+- Electrical Engineering (Power Systems, Wiring & Industrial Works) (Core Engineering): 95%
+- Electronics & Power Control (Circuit Design, PCB & Troubleshooting) (Hardware & Circuit): 92%
+- Robotics & Mechatronics (Chassis, Actuation & Welding Fabrication) (Mechatronics): 90%
+- IoT & Smart Automation (Telemetry, Sensors & Real-Time Control) (Automation): 92%
+- Innovation & Real-Life Problem Solving (10K+ User Scale Impact) (Innovation): 94%
+- Modern Tech, Web Tools, App & Website Development (Digital Products): 93%
+- MERN & Modern Tech Stack (Tech Stack): 88%
+- Graphics, Product Mockups & Video Editing (Creative Media): 86%
+
+## Portfolio Sections
+- [Home & Overview](https://www.rejuyanul-haque-rifat.bro.bd/): Core identity, impact highlights (10K+ users, 14+ systems, 120+ members), and portfolio navigation.
+- [About & Engineering Journey](https://www.rejuyanul-haque-rifat.bro.bd/about): Academic background and progression across Electrical/Industrial, Electronics/Robotics, and Humanitarian/Civic Systems.
+- [Core Capabilities & Skill Meter](https://www.rejuyanul-haque-rifat.bro.bd/skills): Detailed breakdown across Electrical Engineering (95%), Electronics (92%), Robotics & Mechatronics (90%), IoT & Smart Automation (92%), Innovation (94%), Digital Products (93%), MERN & Modern Tech Stack (88%), and Creative Media (86%).
+- [Projects Showcase](https://www.rejuyanul-haque-rifat.bro.bd/projects): Complete catalog of 14 engineering, civic, humanitarian, and community systems.
+- [Impact & Achievements](https://www.rejuyanul-haque-rifat.bro.bd/achievements): Key milestones including Bogura Polytechnic Principal inauguration, Play Store launch, and RoboForce leadership.
+- [Contact](https://www.rejuyanul-haque-rifat.bro.bd/contact): Direct contact channels for collaboration and system engineering inquiries.
+
+## Featured Projects & Detailed Case Studies
+- [BPI RCY BLOOD FINDER](https://www.rejuyanul-haque-rifat.bro.bd/project/bpi-blood-finder): জরুরি রক্তদাতা সন্ধান ও মানবিক সেবা প্ল্যাটফর্ম — রক্তের প্রয়োজন হলে পরিচিত মানুষ, বিভিন্ন গ্রুপ কিংবা সামাজিক যোগাযোগমাধ্যমে দীর্ঘ সময় ধরে রক্তদাতা খোঁজার পরিবর্তে একটি কেন্দ্রীয় ডিজিটাল প্ল্যাটফর্ম থেকে সহজেই প্রয়োজনীয় রক্তদাতা খুঁজে পাওয়া।
+- [HELLO KHETLAL](https://www.rejuyanul-haque-rifat.bro.bd/project/hello-khetlal): ক্ষেতলাল উপজেলার সমন্বিত নাগরিক ও জরুরি সেবা ডিরেক্টরি — ক্ষেতলাল উপজেলার রক্তদাতা, থানা পুলিশ, ফায়ার সার্ভিস, অ্যাম্বুলেন্স, পল্লী বিদ্যুৎ, হাসপাতাল, নিখোঁজ ব্যক্তি অ্যালার্ট (Mun Alert), যাতায়াত ও সরকারি সেবাকে এক ঠিকানায় সংযুক্ত করা।
+- [ROBOFORCE INNOVATION HUB](https://www.rejuyanul-haque-rifat.bro.bd/project/roboforce-hub): বগুড়া ও জয়পুরহাটে রোবোটিক্স, ইলেকট্রনিক্স ও আরঅ্যান্ডডি হাব — শিক্ষার্থীদের তাত্ত্বিক গণ্ডির বাইরে রোবোটিক্স, ইলেকট্রনিক্স, অটোমেশন ও বাস্তবমুখী প্রকৌশল প্রজেক্ট নিয়ে হাতে-কলমে গবেষণা, কর্মশালা এবং টিমভিত্তিক উদ্ভাবন পরিচালনার প্ল্যাটফর্ম।
+- [BGPI HUB](https://www.rejuyanul-haque-rifat.bro.bd/project/bgpi-hub): পলিটেকনিক শিক্ষার্থীদের ক্লাস রুটিন, টপ শিট ও রেজাল্ট পোর্টাল — বগুড়া পলিটেকনিক ইনস্টিটিউটের ডিপার্টমেন্ট ও শিফটভিত্তিক ক্লাস রুটিন, অ্যাসাইনমেন্ট ও প্র্যাকটিক্যাল টপ শিট কাভার তৈরি এবং বোর্ড রেজাল্ট অনুসন্ধান।
+- [SMART ENERGY METER](https://www.rejuyanul-haque-rifat.bro.bd/project/smart-energy-meter): রিয়েল-টাইম ভোল্টেজ, লোড অডিট ও প্রিপেইড মিটারিং — ভোল্টেজ, কারেন্ট, পাওয়ার, ইউনিট (kWh), ফ্রিকোয়েন্সি ও পাওয়ার ফ্যাক্টর রিয়েল-টাইম পর্যবেক্ষণ, খরচ বিশ্লেষণ, প্রিপেইড ব্যালেন্স রিচার্জ ও ওভারলোড সতর্কতা সিস্টেম।
+- [SMART FISH BREEDER (AFBM)](https://www.rejuyanul-haque-rifat.bro.bd/project/smart-fish-breeder): হরমোন-মুক্ত স্বয়ংক্রিয় মৎস্য প্রজনন নিয়ন্ত্রণ ব্যবস্থা — পানির তাপমাত্রা, অক্সিজেন, পিএইচ এবং প্রাকৃতিক পানির স্রোত স্বয়ংক্রিয়ভাবে নিয়ন্ত্রণ ও পর্যবেক্ষণ করে কৃত্রিম হরমোনের ব্যবহার ছাড়াই মাছের প্রজনন উপযোগী পরিবেশ তৈরি।
+- [SMART IRRIGATION SYSTEM](https://www.rejuyanul-haque-rifat.bro.bd/project/smart-irrigation): মাটির আর্দ্রতাভিত্তিক স্বয়ংক্রিয় কৃষি সেচ ব্যবস্থা — ফসলের জমির মাটির আর্দ্রতা ও জলাধারের পানির স্তর অনুযায়ী স্বয়ংক্রিয় বা রিমোট পাম্প নিয়ন্ত্রণ এবং ওভারফ্লো বা ড্রাই-রান সুরক্ষা ব্যবস্থা।
+- [SMART TRAFFIC SOLVING](https://www.rejuyanul-haque-rifat.bro.bd/project/smart-traffic-solving): ৪-মুখী যানবাহনের ঘনত্বভিত্তিক ডাইনামিক সিগন্যাল মডেল — চারদিকের সড়কের (East, West, North, South) গাড়ির ঘনত্ব রিয়েল-টাইমে পরিমাপ করে স্বয়ংক্রিয়ভাবে গ্রিন-সিগন্যালের সময় নির্ধারণ এবং প্রয়োজনে ম্যানুয়াল ওভাররাইড সুবিধা।
+- [SMART RAIL PASSENGER](https://www.rejuyanul-haque-rifat.bro.bd/project/smart-rail-passenger): ডিজিটাল রেল টিকিটিং, স্মার্ট কার্ড ও স্টেশন গেট কন্ট্রোল — যাত্রীদের ডিজিটাল টিকিট বুকিং, স্মার্ট কার্ড ট্যাপ, কাউন্টার ও টিটিই (TTE) যাচাইকরণ এবং কার্ড ভেরিফিকেশনের মাধ্যমে স্বয়ংক্রিয় স্টেশন গেট নিয়ন্ত্রণ ব্যবস্থা।
+- [RESCUE ROBOT](https://www.rejuyanul-haque-rifat.bro.bd/project/rescue-robot): দুর্যোগ ও ঝুঁকিপূর্ণ পরিবেশে উদ্ধার সহায়ক রোবোটিক সিস্টেম — ঝুঁকিপূর্ণ বা দুর্গম স্থানে প্রবেশ করে দূরবর্তী নিয়ন্ত্রণের মাধ্যমে প্রাথমিক পর্যবেক্ষণ, বাধা শনাক্তকরণ ও উদ্ধার কাজে সহায়তাকারী রোবোটিক প্রোটোটাইপ।
+- [SMART HOME SECURITY](https://www.rejuyanul-haque-rifat.bro.bd/project/smart-home-security): স্বয়ংক্রিয় নিরাপত্তা পর্যবেক্ষণ ও অনুপ্রবেশ সতর্কতা সিস্টেম — বাসাবাড়ি ও কর্মশালার প্রবেশপথ সুরক্ষা, অনুপ্রবেশ শনাক্তকরণ, স্বয়ংক্রিয় লক নিয়ন্ত্রণ ও তাৎক্ষণিক জরুরি সতর্কতা প্রদানের সমন্বিত নিরাপত্তা ব্যবস্থা।
+- [NORTH HOSTEL & UNITY FLOOR](https://www.rejuyanul-haque-rifat.bro.bd/project/north-hostel): ছাত্রাবাসের মিল-বাজার ব্যবস্থাপনা ও আবাসিক কমিউনিটি — বগুড়া পলিটেকনিকের উত্তর প্রান্তিক ছাত্রাবাসের দৈনিক মিল, বাজার খরচ, মাসিক অডিট ও নোটিশ বোর্ড পরিচালনা এবং ৩য় তলা পূর্ব ব্লকের (Unity Floor) আবাসিক সদস্যদের স্মৃতি ও ইভেন্ট সংরক্ষণ।
+- [KHETLAL SPORTS UNIVERSE](https://www.rejuyanul-haque-rifat.bro.bd/project/khetlal-sports): উপজেলার ক্রীড়া প্রতিযোগিতা, অ্যাথলেট ও ফিটনেস প্ল্যাটফর্ম — ক্ষেতলাল উপজেলার ক্রিকেট, ফুটসাল, ম্যারাথন, দাবা, ই-স্পোর্টস এবং ফিটনেস উইংস কার্যক্রম একত্রিত করে খেলোয়াড় নিবন্ধন, ইভেন্ট ম্যানেজমেন্ট ও ডিজিটাল অ্যাথলেট প্রোফাইল প্রদান।
+- [BPF TOURNAMENT ZONE](https://www.rejuyanul-haque-rifat.bro.bd/project/bpf-tournament): ক্রিকেট টুর্নামেন্ট, টিম ড্র ও লাইভ স্কোরিং সিস্টেম — স্থানীয় ক্রিকেট টুর্নামেন্টের জন্য প্লেয়ার রেজিস্ট্রেশন, টিম গঠন, ফিক্সচার, পয়েন্ট টেবিল ও তাৎক্ষণিক লাইভ স্কোরবোর্ড পরিচালনার পূর্ণাঙ্গ ব্যবস্থাপনা।
+
+## Key Achievements
+- ১০,০০০+ সক্রিয় ইউজার বেস পরিচালনা (রিয়েল-ওয়ার্ল্ড স্কেল ও ইমপ্যাক্ট): নাগরিক সেবা, রক্তদান, ক্যাম্পাস, ক্রীড়া ও স্মার্ট অটোমেশন প্ল্যাটফর্ম মিলিয়ে ১০,০০০+ সক্রিয় ব্যবহারকারীর নির্ভরযোগ্য সেবা ও সিস্টেম মেইনটেন্যান্স।
+- BPI RCY Blood Finder উদ্বোধন ও প্লে-স্টোর রিলিজ (প্রাতিষ্ঠানিক ও মানবিক স্বীকৃতি): বগুড়া সরকারি পলিটেকনিক ইনস্টিটিউটের অধ্যক্ষ কর্তৃক আনুষ্ঠানিকভাবে উদ্বোধিত, BPI যুব রেড ক্রিসেন্ট রেসপন্স টিম কর্তৃক পরিচালিত ও Android প্যাকেজ হিসেবে প্রকাশিত।
+- RoboForce Innovation Hub নেতৃত্ব (প্রতিষ্ঠাতা ও নির্বাহী পরিচালক): বগুড়া ও জয়পুরহাটে ১২০+ সদস্যের রোবোটিক্স, মেকাট্রনিক্স ও প্রকৌশল কমিউনিটি পরিচালনা; ৪৫+ প্রজেক্ট, ২৫+ কর্মশালা ও ১৫+ পুরস্কার অর্জনে মেন্টরিং।
+- ইলেকট্রিক্যাল, ইলেকট্রনিক্স ও রোবোটিক্স অর্জন (ইঞ্জিনিয়ারিং ও প্রতিযোগিতা): স্মার্ট এনার্জি মিটারিং, পাওয়ার ইলেকট্রনিক্স কন্ট্রোল, উদ্ধার রোবট, ইন্ডাস্ট্রিয়াল ওয়্যারিং-ফ্যাব্রিকেশন এবং জাতীয় ও আন্তর্জাতিক টেক ইভেন্টে অংশগ্রহণ।
+
+## Public Contact & Profiles
+- Email: mdrifat7464@gmail.com
+- Phone: +8801522138626
+- GitHub: https://github.com/rejuyanul-haque-rifat
+- Facebook: https://facebook.com/rejuyanul.haque.rifat.r
