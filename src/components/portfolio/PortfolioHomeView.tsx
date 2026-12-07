@@ -16,11 +16,72 @@ import {
 
 declare global {
   interface Window {
-    Typed: any;
     gsap: any;
     ScrollTrigger: any;
   }
 }
+
+const RoleTyper = ({ roles }: { roles: string[] }) => {
+  const [roleIdx, setRoleIdx] = useState(0);
+  const [charCount, setCharCount] = useState(roles[0]?.length || 0);
+  const [phase, setPhase] = useState<'holding' | 'deleting' | 'typing'>('holding');
+
+  useEffect(() => {
+    if (!roles.length) return;
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      setRoleIdx(0);
+      setCharCount(roles[0].length);
+      return;
+    }
+
+    const currentRole = roles[roleIdx] || '';
+    let delay = 50;
+    let nextAction: () => void;
+
+    if (phase === 'holding') {
+      delay = 1900;
+      nextAction = () => setPhase('deleting');
+    } else if (phase === 'deleting') {
+      if (charCount > 0) {
+        delay = 28;
+        nextAction = () => setCharCount(c => Math.max(0, c - 1));
+      } else {
+        delay = 220;
+        nextAction = () => {
+          setRoleIdx(i => (i + 1) % roles.length);
+          setPhase('typing');
+        };
+      }
+    } else {
+      if (charCount < currentRole.length) {
+        delay = 48;
+        nextAction = () => setCharCount(c => Math.min(currentRole.length, c + 1));
+      } else {
+        delay = 40;
+        nextAction = () => setPhase('holding');
+      }
+    }
+
+    const timer = setTimeout(nextAction, delay);
+    return () => clearTimeout(timer);
+  }, [roles, roleIdx, charCount, phase]);
+
+  const currentRole = roles[roleIdx] || '';
+  const visibleText = currentRole.slice(0, charCount);
+
+  return (
+    <span className="inline leading-snug">
+      <span className="text-electric mr-2">&gt;</span>
+      <span id="typed-text">{visibleText}</span>
+      <span
+        aria-hidden="true"
+        className={`inline-block w-[0.55ch] h-[0.14em] bg-neon ml-1 align-baseline ${
+          phase === 'holding' ? 'typing-cursor' : ''
+        }`}
+      ></span>
+    </span>
+  );
+};
 
 const CATEGORY_TABS: Array<{ id: ProjectCategory; label: string }> = [
   { id: 'all', label: 'সবগুলো' },
@@ -83,7 +144,6 @@ export default function App() {
   const tabListRef = useRef<HTMLDivElement>(null);
   const tabPillRef = useRef<HTMLDivElement>(null);
   const tabButtonRefs = useRef<Record<string, HTMLButtonElement | null>>({});
-  const typedRef = useRef<any>(null);
   const pathname = usePathname();
 
   const categoryCounts = useMemo(() => {
@@ -162,17 +222,6 @@ export default function App() {
     }
 
     const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-    if (window.Typed) {
-      typedRef.current = new window.Typed('#typed-text', {
-        strings: PORTFOLIO_CONFIG.roles,
-        typeSpeed: 50,
-        backSpeed: 30,
-        backDelay: 2000,
-        loop: true,
-        cursorChar: '_'
-      });
-    }
 
     if (!reducedMotion && window.gsap && window.ScrollTrigger) {
       window.gsap.registerPlugin(window.ScrollTrigger);
@@ -310,9 +359,6 @@ export default function App() {
       meterObserver?.disconnect();
       if (window.ScrollTrigger) {
         window.ScrollTrigger.getAll().forEach((trigger: any) => trigger.kill());
-      }
-      if (typedRef.current) {
-        typedRef.current.destroy();
       }
     };
   }, []);
@@ -587,19 +633,13 @@ export default function App() {
 
         <div className="max-w-5xl mx-auto grid lg:grid-cols-2 gap-10 lg:gap-12 items-center lg:items-start w-full mt-6 md:mt-0 relative z-10">
           <div className="hero-reveal order-2 lg:order-1 text-center lg:text-left">
-            <div className="inline-flex items-center gap-2 md:gap-3 px-4 py-2 md:px-6 md:py-2.5 rounded-full bg-white/70 dark:bg-slate-900/70 border border-electric/30 shadow-sm mx-auto lg:mx-0 mb-6 md:mb-10">
-              <span className="pulse-node shrink-0"></span>
-              <span className="text-[10px] md:text-xs font-bold text-slate-800 dark:text-white tracking-widest uppercase">Founder @ RoboForce Innovation Hub</span>
-            </div>
-
             <h1 className="text-4xl md:text-6xl lg:text-8xl font-black leading-[1.1] mb-4 md:mb-6 tracking-tighter text-slate-900 dark:text-white">
               REJUYANUL <br className="hidden md:block" /> HAQUE <br className="hidden md:block" />
-              <span className="text-gradient ml-2 md:ml-0">RIFAT</span>
+              <span className="text-gradient drop-shadow-[0_2px_10px_rgba(6,182,212,0.2)] dark:drop-shadow-[0_0_24px_rgba(6,182,212,0.35)] ml-2 md:ml-0">RIFAT</span>
             </h1>
 
-            <div className="h-8 md:h-16 mb-4 md:mb-8 text-lg md:text-3xl lg:text-4xl font-bold text-slate-700 dark:text-slate-300 flex justify-center lg:justify-start items-center gap-2">
-              <span className="text-electric">&gt;</span>
-              <span id="typed-text"></span>
+            <div className="min-h-[3rem] md:min-h-[3.25rem] mb-4 md:mb-8 text-base sm:text-xl md:text-2xl lg:text-[22px] xl:text-[25px] font-bold text-slate-700 dark:text-slate-300 flex justify-center lg:justify-start items-center">
+              <RoleTyper roles={PORTFOLIO_CONFIG.roles} />
             </div>
 
             <p className="text-sm md:text-lg lg:text-xl max-w-xl text-slate-600 dark:text-slate-400 mb-8 md:mb-10 leading-relaxed mx-auto lg:mx-0 font-medium">
@@ -644,7 +684,7 @@ export default function App() {
             </div>
           </div>
 
-          <div className="relative flex justify-center items-center lg:items-start hero-reveal order-1 lg:order-2 mb-6 lg:mb-0 mt-8 lg:mt-[80px]">
+          <div className="relative flex justify-center items-center lg:items-start hero-reveal order-1 lg:order-2 mb-6 lg:mb-0 mt-8 lg:mt-[24px]">
             <div
               className="hidden md:block absolute -inset-6 rounded-full pointer-events-none opacity-75"
               style={{ background: 'radial-gradient(circle, rgba(14,165,233,0.18) 0%, rgba(6,182,212,0.1) 45%, transparent 72%)' }}

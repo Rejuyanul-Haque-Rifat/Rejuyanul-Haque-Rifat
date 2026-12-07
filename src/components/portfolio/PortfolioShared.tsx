@@ -73,6 +73,8 @@ export const CustomCursorOverlay = () => {
     const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
     if (!finePointer || reducedMotion) return;
 
+    document.documentElement.classList.add('custom-cursor-active');
+
     let cursorRaf = 0;
     let targetX = -100;
     let targetY = -100;
@@ -144,14 +146,23 @@ export const CustomCursorOverlay = () => {
       }
     };
 
+    const handleMouseLeaveWindow = () => {
+      cursorVisible = false;
+      if (cursorRef.current) cursorRef.current.style.opacity = '0';
+      if (cursorRingRef.current) cursorRingRef.current.style.opacity = '0';
+    };
+
     document.addEventListener('mousemove', handleMouseMove, { passive: true });
     document.addEventListener('mouseover', handleMouseOver, { passive: true });
     document.addEventListener('mouseout', handleMouseOut, { passive: true });
+    document.documentElement.addEventListener('mouseleave', handleMouseLeaveWindow);
 
     return () => {
+      document.documentElement.classList.remove('custom-cursor-active');
       document.removeEventListener('mousemove', handleMouseMove);
       document.removeEventListener('mouseover', handleMouseOver);
       document.removeEventListener('mouseout', handleMouseOut);
+      document.documentElement.removeEventListener('mouseleave', handleMouseLeaveWindow);
       if (cursorRaf) cancelAnimationFrame(cursorRaf);
     };
   }, []);
